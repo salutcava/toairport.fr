@@ -27,7 +27,7 @@ Site statique (HTML/CSS/JS sans build) de réservation de taxi entre Paris et le
 | `server/server.test.mjs` | Tests du serveur et de la réservation (`npm test`) |
 | `Dockerfile` | Image construite par Coolify (Node 22, `npm ci --omit=dev`, fichiers internes retirés) |
 | `sitemap.xml`, `robots.txt` | Référencement |
-| `llms.txt` | Résumé du site pour les assistants IA (format [llmstxt.org](https://llmstxt.org)) : faits clés (forfaits, rives, suppléments, contact) et liens vers chaque page. À tenir à jour avec les tarifs, et à chaque page ajoutée ou retirée du sitemap. Vérifié par `npm test` et `npm run check:live`. |
+| `llms.txt` | Résumé du site pour les assistants IA (format [llmstxt.org](https://llmstxt.org)) : faits clés (forfaits, rives, suppléments, contact) et liens vers chaque page. À tenir à jour avec les tarifs, et à chaque page ajoutée ou retirée du sitemap. Signalé en commentaire dans `robots.txt` (aucune directive standard n'existe pour lui). Vérifié par `npm test` et `npm run check:live`. |
 | `docs/` | Documents de travail SEO (fiche Google, partenaires). Jamais servis en ligne, comme `README.md`, `package.json`, `scripts/` et `server/` (absents de l'image et refusés par le serveur), mais visibles sur GitHub : le dépôt est public. |
 
 Variables d'environnement de la ressource Coolify (modèle dans `.env.example`) : `OVH_SMTP_HOST`, `OVH_SMTP_PORT`, `OVH_EMAIL_USER`, `OVH_EMAIL_PASS`, `RECIPIENT_EMAIL` (boîte qui reçoit les demandes), et pour l'alerte WhatsApp `WHATSAPP_TOKEN`, `WHATSAPP_PHONE_ID`, `WHATSAPP_ALERTE_TO`.
