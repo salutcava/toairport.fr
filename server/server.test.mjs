@@ -58,6 +58,14 @@ test('sert les fichiers avec leur type', async () => {
   assert.match((await appel('/robots.txt')).entetes['content-type'], /text\/plain/);
 });
 
+test('sert llms.txt en texte, avec les liens du site', async () => {
+  const r = await appel('/llms.txt');
+  assert.equal(r.statut, 200);
+  assert.match(r.entetes['content-type'], /text\/plain; charset=utf-8/);
+  assert.match(r.texte, /^# toAirport\.fr/);
+  assert.match(r.texte, /https:\/\/toairport\.fr\/tarifs\//);
+});
+
 test('répond 304 quand le fichier n\'a pas changé', async () => {
   const { entetes } = await appel('/robots.txt');
   const r = await appel('/robots.txt', { entetes: { 'If-None-Match': entetes.etag } });

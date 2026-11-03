@@ -1,4 +1,4 @@
-// Vérifie que chaque adresse du sitemap.xml local répond 200 en ligne, sans noindex.
+// Vérifie que chaque adresse du sitemap.xml local répond 200 en ligne, sans noindex, ainsi que /llms.txt.
 // Usage : npm run check:live (sortie en erreur si une page pose problème).
 // CHECK_BASE=https://toairport.vps.olivierlam.fr npm run check:live vérifie une autre adresse que toairport.fr.
 // Avec CHECK_BASE, l'en-tête X-Robots-Tag: noindex est attendu (le serveur le pose hors toairport.fr) :
@@ -10,6 +10,8 @@ const sitemap = readFileSync(new URL('../sitemap.xml', import.meta.url), 'utf8')
 const base = process.env.CHECK_BASE?.replace(/\/$/, '');
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)]
   .map((m) => (base ? m[1].replace('https://toairport.fr', base) : m[1]));
+// llms.txt n'est pas dans le sitemap (pas une page) mais doit répondre comme elles.
+urls.push(`${base ?? 'https://toairport.fr'}/llms.txt`);
 
 let erreurs = 0;
 for (const url of urls) {

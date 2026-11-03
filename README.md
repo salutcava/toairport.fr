@@ -27,6 +27,7 @@ Site statique (HTML/CSS/JS sans build) de réservation de taxi entre Paris et le
 | `server/server.test.mjs` | Tests du serveur et de la réservation (`npm test`) |
 | `Dockerfile` | Image construite par Coolify (Node 22, `npm ci --omit=dev`, fichiers internes retirés) |
 | `sitemap.xml`, `robots.txt` | Référencement |
+| `llms.txt` | Résumé du site pour les assistants IA (format [llmstxt.org](https://llmstxt.org)) : faits clés (forfaits, rives, suppléments, contact) et liens vers chaque page. À tenir à jour avec les tarifs, et à chaque page ajoutée ou retirée du sitemap. Vérifié par `npm test` et `npm run check:live`. |
 | `docs/` | Documents de travail SEO (fiche Google, partenaires). Jamais servis en ligne, comme `README.md`, `package.json`, `scripts/` et `server/` (absents de l'image et refusés par le serveur), mais visibles sur GitHub : le dépôt est public. |
 
 Variables d'environnement de la ressource Coolify (modèle dans `.env.example`) : `OVH_SMTP_HOST`, `OVH_SMTP_PORT`, `OVH_EMAIL_USER`, `OVH_EMAIL_PASS`, `RECIPIENT_EMAIL` (boîte qui reçoit les demandes), et pour l'alerte WhatsApp `WHATSAPP_TOKEN`, `WHATSAPP_PHONE_ID`, `WHATSAPP_ALERTE_TO`.
@@ -55,7 +56,7 @@ Arrêté du 24 décembre 2025 relatif aux tarifs des courses de taxi pour 2026 (
 - La prise en charge (4,48 € au plus) concerne les courses au compteur, pas les forfaits.
 - Les forfaits ne s'appliquent qu'aux adresses dans Paris.
 
-Les montants sont aussi dans le bloc `TARIFS` de `assets/prix.js`, qui calcule le prix affiché dans les formulaires. Les montants, l'année et la date de l'arrêté apparaissent sur toutes les pages (title, meta, JSON-LD, contenu, pied de page). À chaque nouvel arrêté annuel, tout mettre à jour d'un coup : `grep -rn "2026\|24 décembre 2025" --include=index.html .`
+Les montants sont aussi dans le bloc `TARIFS` de `assets/prix.js`, qui calcule le prix affiché dans les formulaires. Les montants, l'année et la date de l'arrêté apparaissent sur toutes les pages (title, meta, JSON-LD, contenu, pied de page). Ils figurent aussi dans `llms.txt`. À chaque nouvel arrêté annuel, tout mettre à jour d'un coup : `grep -rn "2026\|24 décembre 2025" --include=index.html --include=llms.txt .`
 
 ## Blocs de contenu des pages trajet
 
@@ -197,7 +198,7 @@ Mise en page aux couleurs du site (noir `#0a0a0b`, doré `#c9a96e`), en tableaux
 
 ## Vérification en ligne
 
-`npm run check:live` lit `sitemap.xml`, interroge chaque adresse en ligne et sort en erreur si une page ne répond pas 200 ou porte un `noindex`. À lancer après chaque push : une page du dépôt en 404 en ligne signale un déploiement qui n'est pas passé. `CHECK_BASE=https://toairport.vps.olivierlam.fr npm run check:live` vérifie la même liste sur une autre adresse (adresse d'essai, ou `http://localhost:3000`). Avec `CHECK_BASE`, l'en-tête `X-Robots-Tag: noindex` est attendu et ignoré : seule la balise meta `robots` compte. Le sitemap ne liste que des pages indexables (pas `mentions-legales/`, qui est en `noindex`).
+`npm run check:live` lit `sitemap.xml`, interroge chaque adresse en ligne (plus `/llms.txt`) et sort en erreur si une page ne répond pas 200 ou porte un `noindex`. À lancer après chaque push : une page du dépôt en 404 en ligne signale un déploiement qui n'est pas passé. `CHECK_BASE=https://toairport.vps.olivierlam.fr npm run check:live` vérifie la même liste sur une autre adresse (adresse d'essai, ou `http://localhost:3000`). Avec `CHECK_BASE`, l'en-tête `X-Robots-Tag: noindex` est attendu et ignoré : seule la balise meta `robots` compte. Le sitemap ne liste que des pages indexables (pas `mentions-legales/`, qui est en `noindex`).
 
 ## Répartition des requêtes de prix
 
