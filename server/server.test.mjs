@@ -135,7 +135,8 @@ test('réservation complète : un email opérateur, un email client dans sa lang
     nom: 'Client Test', email: 'client@example.test', telephone: '0600000000',
     adresse: '1 rue de Rennes', date: '2026-11-10', heure: '08:00', trajet: 'Paris → Orly', lang: 'en',
   };
-  const r = await traiterReservation(JSON.stringify(demande), { env, transport });
+  // Horloge fixée : sans elle, la date de la demande finit par passer et le sujet prend la mention URGENT.
+  const r = await traiterReservation(JSON.stringify(demande), { env, transport, maintenant: new Date('2026-10-28T11:04:00Z') });
   assert.equal(r.statusCode, 200);
   assert.equal(envoyes.length, 2);
   assert.equal(envoyes[0].to, 'operateur@example.test');
