@@ -12,7 +12,7 @@ Site statique (HTML/CSS/JS sans build) de réservation de taxi entre Paris et le
 | `taxi-montparnasse-orly/`, `taxi-austerlitz-orly/`, `taxi-gare-de-lyon-orly/` | Pages gare (voir « Ajouter une page gare ») |
 | `taxi-orly-cdg/` | Transfert entre aéroports : pas de forfait, course au compteur |
 | `taxi-ou-uber-aeroport/`, `taxi-ou-ligne-14-orly/`, `taxi-ou-rer-b-cdg/` | Pages comparatives (voir « Pages comparatives ») |
-| `vtc-paris-cdg/`, `reservation/`, `mentions-legales/` | Autres pages |
+| `reservation/`, `mentions-legales/` | Autres pages |
 
 Éditeur du site : LAMSTER, EURL au capital de 1 €, SIRET 944 775 337 00016, 60 rue François Ier, 75008 Paris, gérant Olivier Lam (vérifié sur l'Annuaire des Entreprises le 28 octobre 2026). Ces informations sont dans `mentions-legales/`, avec les sous-traitants qui reçoivent les données du formulaire (OVH, Meta pour l'alerte WhatsApp) : un nouveau sous-traitant s'y ajoute.
 | `en/paris-airport-taxi-fares/`, `en/orly-airport-taxi/`, `en/cdg-airport-taxi/` | Version anglaise (voir « Version anglaise ») |
@@ -134,7 +134,7 @@ Une nouvelle page reprend les trois balises d'icône du `<head>` et les deux `<i
 3. Supplément de réservation : immédiate (4 €) si la prise en charge est à moins de `delaiImmediateMin` minutes, sinon à l'avance (7 €), plus 5,50 € par passager au-delà de 4. Le total est présenté comme un maximum.
 4. Le détail du calcul part dans un champ caché `prix`, repris dans l'email opérateur (« Prix affiché »).
 
-Désactivé par `data-calc="off"` sur le formulaire (pages VTC et Orly ↔ CDG, sans forfait). Textes en anglais sur les pages `lang="en"`.
+Désactivé par `data-calc="off"` sur le formulaire (page Orly ↔ CDG, sans forfait). Textes en anglais sur les pages `lang="en"`.
 
 ## Version anglaise
 
@@ -165,7 +165,7 @@ Depuis le 27 octobre 2026, le site tourne sur le VPS OVH `141.94.205.4`, piloté
 - **Déploiement** : un push sur `main` déclenche le webhook GitHub, Coolify reconstruit l'image du `Dockerfile` et la remplace sans coupure (une vingtaine de secondes). Bouton « Redeploy » dans Coolify pour relancer à la main.
 - **Domaines de la ressource Coolify** : `https://toairport.fr`, `https://www.toairport.fr` et `https://toairport.vps.olivierlam.fr` (adresse d'essai). Certificats Let's Encrypt gérés par Coolify, compression gzip activée dans la ressource.
 - **DNS** (zone OVH `toairport.fr`) : `toairport.fr` et `www` en A vers `141.94.205.4`. MX et TXT (mail OVH, validations Search Console) ne dépendent pas de l'hébergement.
-- **Serveur** (`server/server.mjs`, sans framework) : sert les dossiers du dépôt tels quels, redirige `/tarifs` vers `/tarifs/`, `…/index.html` vers son dossier (`/index.html` -> `/`) et `www` vers le domaine nu, pose les en-têtes de sécurité (`X-Frame-Options`, `nosniff`, `Referrer-Policy`, `Permissions-Policy`) et refuse les fichiers internes et les chemins commençant par un point. Le formulaire appelle `POST /api/reservation` (anciennement `/.netlify/functions/reservation`).
+- **Serveur** (`server/server.mjs`, sans framework) : sert les dossiers du dépôt tels quels, redirige `/tarifs` vers `/tarifs/`, les pages retirées vers leur remplaçante (`ANCIENNES_PAGES`, ex. `/vtc-paris-cdg/` -> `/taxi-paris-cdg/`, le site ne propose plus de VTC), `…/index.html` vers son dossier (`/index.html` -> `/`) et `www` vers le domaine nu, pose les en-têtes de sécurité (`X-Frame-Options`, `nosniff`, `Referrer-Policy`, `Permissions-Policy`) et refuse les fichiers internes et les chemins commençant par un point. Le formulaire appelle `POST /api/reservation` (anciennement `/.netlify/functions/reservation`).
 - **Domaine indexable** : seul `toairport.fr` est indexé. Toute autre adresse (l'adresse d'essai `toairport.vps.olivierlam.fr`) reçoit l'en-tête `X-Robots-Tag: noindex` sur chaque réponse, pour que Google ne la prenne pas pour un doublon du site. `localhost` et `127.0.0.1` en sont dispensés. Coolify pose aussi `X-Robots-Tag: noindex, nofollow` sur ses adresses `*.vps.olivierlam.fr` ; l'en-tête du serveur couvre toute autre adresse qui pointerait sur le conteneur.
 - **http vers https** : redirection 302 faite par le middleware `redirect-to-https` que Coolify génère dans les étiquettes Traefik. La passer en 301 obligerait à gérer les étiquettes à la main (« Label management »), ce qui fige la configuration des domaines : laissé tel quel, Google suit la 302 et retient l'adresse https par le canonical.
 - **Cache** : images, icônes, polices et `assets/vendor/` (GSAP) sont servis avec `Cache-Control: public, max-age=2592000` (30 jours). Une image régénérée sous le même nom peut donc rester l'ancienne jusqu'à 30 jours chez un visiteur déjà venu : changer son nom si la nouvelle doit se voir tout de suite. HTML, CSS et JS restent revalidés à chaque visite (`max-age=0`, ETag, réponse 304), leurs noms ne changeant pas d'un déploiement à l'autre.

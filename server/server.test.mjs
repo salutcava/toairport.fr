@@ -100,6 +100,14 @@ test('/index.html renvoie vers son dossier', async () => {
   }
 });
 
+test('une page retirée renvoie vers sa remplaçante', async () => {
+  for (const chemin of ['/vtc-paris-cdg/', '/vtc-paris-cdg']) {
+    const r = await appel(chemin);
+    assert.equal(r.statut, 301, chemin);
+    assert.equal(r.entetes.location, '/taxi-paris-cdg/', chemin);
+  }
+});
+
 test('noindex sur tout autre domaine que toairport.fr, sauf en local', async () => {
   assert.equal((await appel('/')).entetes['x-robots-tag'], undefined);
   assert.equal((await appel('/', { hote: 'localhost:3000' })).entetes['x-robots-tag'], undefined);

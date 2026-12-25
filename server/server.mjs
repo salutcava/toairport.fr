@@ -47,6 +47,12 @@ const ENTETES = {
   'Permissions-Policy': 'geolocation=(), microphone=(), camera=()',
 };
 
+// Pages retirées du site, redirigées en 301 vers leur remplaçante pour garder les liens entrants.
+// /vtc-paris-cdg/ : le site ne propose plus de VTC depuis le 25 décembre 2026.
+const ANCIENNES_PAGES = new Map([
+  ['/vtc-paris-cdg', '/taxi-paris-cdg/'],
+]);
+
 const TAILLE_MAX_CORPS = 20_000;
 
 // Seul domaine indexable. Les autres (adresse d'essai toairport.vps.olivierlam.fr) reçoivent
@@ -112,6 +118,8 @@ async function fichier(req, res, url, racine) {
   if (chemin.endsWith('/index.html')) {
     return repondre(res, 301, { Location: `${chemin.slice(0, -'index.html'.length)}${url.search}` });
   }
+  const remplacante = ANCIENNES_PAGES.get(chemin.replace(/\/$/, ''));
+  if (remplacante) return repondre(res, 301, { Location: `${remplacante}${url.search}` });
   const segments = chemin.split('/').filter(Boolean);
   if (segments.some((s) => s.startsWith('.')) || BLOQUES.has(segments[0])) return introuvable(res, tete);
 

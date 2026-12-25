@@ -25,7 +25,6 @@
 - [Taxi Paris → Orly](https://toairport.fr/taxi-paris-orly/): forfait 36 € ou 45 €, prix depuis chaque gare.
 - [Taxi Orly → Paris](https://toairport.fr/taxi-orly-paris/): bornes taxi, durée, suivi de vol.
 - [Taxi Orly ↔ CDG](https://toairport.fr/taxi-orly-cdg/): transfert entre aéroports, sans forfait, course au compteur.
-- [VTC Paris → CDG](https://toairport.fr/vtc-paris-cdg/): chauffeur privé, véhicule premium, à partir de 70 €.
 
 ## Gares
 

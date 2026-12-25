@@ -6,7 +6,7 @@
  * (voir README, « Tarifs de référence »).
  *
  * Le calculateur s'attache à #booking-form, sauf si le formulaire porte data-calc="off"
- * (pages VTC et Orly ↔ CDG, sans forfait). L'aéroport est déduit du champ trajet et du
+ * (page Orly ↔ CDG, sans forfait). L'aéroport est déduit du champ trajet et du
  * champ airport ; l'arrondissement du code postal de l'adresse, saisi ou trouvé par
  * l'API Géoplateforme (data.geopf.fr, gratuite, sans clé).
  */
