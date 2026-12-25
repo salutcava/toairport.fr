@@ -1,0 +1,1275 @@
+{
+ "categories": [
+  {
+   "id": "tarifs",
+   "label": "Tarifs et réservation"
+  },
+  {
+   "id": "cdg",
+   "label": "Aéroport CDG"
+  },
+  {
+   "id": "orly",
+   "label": "Aéroport d’Orly"
+  },
+  {
+   "id": "gares",
+   "label": "Gares parisiennes et Orly"
+  },
+  {
+   "id": "comparer",
+   "label": "Taxi, Uber ou transports"
+  }
+ ],
+ "questions": [
+  {
+   "id": "tarifs-1",
+   "categorie": "tarifs",
+   "question": "Ces tarifs sont-ils obligatoires pour tous les taxis ?",
+   "reponse": "Oui. Les forfaits aéroport sont fixés par arrêté préfectoral et obligatoires pour tous les taxis parisiens agréés. Aucun taxi ne peut vous facturer plus ou moins.",
+   "motsCles": [
+    "tarif",
+    "tarifs",
+    "prix",
+    "forfait",
+    "combien",
+    "coût"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/tarifs/"
+    }
+   ]
+  },
+  {
+   "id": "tarifs-2",
+   "categorie": "tarifs",
+   "question": "Y a-t-il des suppléments possibles ?",
+   "reponse": "Oui : supplément de réservation immédiate (4€) ou à l'avance (7€), et supplément passager de 5,50€ à partir du 5e passager.",
+   "motsCles": [
+    "tarif",
+    "tarifs",
+    "prix",
+    "forfait",
+    "combien",
+    "coût"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/tarifs/"
+    }
+   ]
+  },
+  {
+   "id": "tarifs-3",
+   "categorie": "tarifs",
+   "question": "Le tarif est-il le même de nuit ?",
+   "reponse": "Oui pour les forfaits aéroport. Le tarif forfaitaire est identique de jour comme de nuit, week-ends et jours fériés inclus.",
+   "motsCles": [
+    "tarif",
+    "tarifs",
+    "prix",
+    "forfait",
+    "combien",
+    "coût"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/tarifs/"
+    }
+   ]
+  },
+  {
+   "id": "tarifs-4",
+   "categorie": "tarifs",
+   "question": "Quel est le prix d'un taxi entre une gare parisienne et Orly ?",
+   "reponse": "36€ depuis les gares de la rive gauche (Montparnasse, Austerlitz) et 45€ depuis celles de la rive droite (gare de Lyon, gare du Nord, gare de l'Est, Saint-Lazare). Le détail est sur les pages prix du taxi Paris Orly et taxi Montparnasse ↔ Orly.",
+   "motsCles": [
+    "tarif",
+    "tarifs",
+    "prix",
+    "forfait",
+    "combien",
+    "coût"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/tarifs/"
+    }
+   ]
+  },
+  {
+   "id": "tarifs-5",
+   "categorie": "tarifs",
+   "question": "Comment payer le taxi aéroport ?",
+   "reponse": "Espèces, carte bancaire (obligatoire pour tous les taxis parisiens), virement. Facture TVA disponible sur demande.",
+   "motsCles": [
+    "tarif",
+    "tarifs",
+    "prix",
+    "forfait",
+    "combien",
+    "coût"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/tarifs/"
+    }
+   ]
+  },
+  {
+   "id": "reservation-1",
+   "categorie": "tarifs",
+   "question": "Quand puis-je réserver ?",
+   "reponse": "Vous pouvez réserver jusqu'à quelques heures avant votre départ. Nous recommandons de réserver 24h à l'avance pour garantir la disponibilité.",
+   "motsCles": [
+    "réserver",
+    "réservation",
+    "commander",
+    "annulation",
+    "acompte"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/reservation/"
+    }
+   ]
+  },
+  {
+   "id": "reservation-2",
+   "categorie": "tarifs",
+   "question": "Y a-t-il un acompte à payer ?",
+   "reponse": "Non, aucun prépaiement n'est requis. Vous payez directement le chauffeur après la course, en espèces ou par carte bancaire.",
+   "motsCles": [
+    "réserver",
+    "réservation",
+    "commander",
+    "annulation",
+    "acompte"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/reservation/"
+    }
+   ]
+  },
+  {
+   "id": "reservation-3",
+   "categorie": "tarifs",
+   "question": "Puis-je annuler ma réservation ?",
+   "reponse": "Oui, gratuitement jusqu'à 1 heure avant le départ prévu. Contactez-nous par téléphone ou SMS.",
+   "motsCles": [
+    "réserver",
+    "réservation",
+    "commander",
+    "annulation",
+    "acompte"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/reservation/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-paris-cdg-1",
+   "categorie": "cdg",
+   "question": "Le tarif est-il identique de nuit ?",
+   "reponse": "Oui. Pour les trajets forfaitaires aéroport, le tarif est identique de jour comme de nuit, week-ends et jours fériés inclus. C'est l'un des grands avantages du forfait réglementé par rapport aux applications de chauffeur privé, dont le prix est libre.",
+   "motsCles": [
+    "cdg",
+    "roissy",
+    "charles de gaulle",
+    "aller",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-paris-cdg/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-paris-cdg-2",
+   "categorie": "cdg",
+   "question": "Mon vol est retardé - que se passe-t-il ?",
+   "reponse": "Pour les prises en charge depuis l'aéroport, nous suivons votre vol en temps réel. Si vous partez de Paris, prévenez-nous en cas de changement. Il n'y a pas de frais d'annulation si vous nous prévenez plus d'1 heure avant.",
+   "motsCles": [
+    "cdg",
+    "roissy",
+    "charles de gaulle",
+    "aller",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-paris-cdg/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-paris-cdg-3",
+   "categorie": "cdg",
+   "question": "Comment reconnaître un vrai taxi parisien à CDG ?",
+   "reponse": "Un taxi parisien agréé doit avoir : un dispositif lumineux sur le toit, un compteur homologué, un numéro de taxi sur l'aile avant droite et un horodateur. Méfiez-vous des rabatteurs non officiels aux sorties de terminaux.",
+   "motsCles": [
+    "cdg",
+    "roissy",
+    "charles de gaulle",
+    "aller",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-paris-cdg/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-paris-cdg-4",
+   "categorie": "cdg",
+   "question": "Puis-je payer par carte bancaire ?",
+   "reponse": "Oui, le paiement par carte est accepté. Depuis 2016, tous les taxis parisiens sont tenus d'accepter le paiement par carte bancaire. Nous acceptons aussi les espèces et pouvons émettre une facture TVA.",
+   "motsCles": [
+    "cdg",
+    "roissy",
+    "charles de gaulle",
+    "aller",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-paris-cdg/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-paris-cdg-5",
+   "categorie": "cdg",
+   "question": "Quelle est la différence entre taxi et application de chauffeur privé pour aller à CDG ?",
+   "reponse": "Le taxi parisien sous licence applique les tarifs forfaitaires officiels réglementés (56€/65€). Les applications de chauffeur privé pratiquent des tarifs libres - parfois moins chers hors pointe, parfois beaucoup plus chers (surge pricing). Le taxi offre une garantie tarifaire que ces applications n'ont pas.",
+   "motsCles": [
+    "cdg",
+    "roissy",
+    "charles de gaulle",
+    "aller",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-paris-cdg/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-cdg-paris-1",
+   "categorie": "cdg",
+   "question": "Où prendre le taxi officiel à CDG ?",
+   "reponse": "Les taxis officiels sont aux bornes signalisées en sortie de chaque terminal. Terminal 1 : niveau Arrivées porte 24. Terminal 2A/B : porte A2. Terminal 2C/D : porte C8. Terminal 2E/F : porte E4. Terminal 3 : face aux sorties Arrivées. Évitez absolument les rabatteurs qui abordent les passagers à l'intérieur.",
+   "motsCles": [
+    "cdg",
+    "roissy",
+    "charles de gaulle",
+    "arrivée",
+    "retour",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-cdg-paris/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-cdg-paris-2",
+   "categorie": "cdg",
+   "question": "Mon chauffeur attend-il si mon vol est retardé ?",
+   "reponse": "Oui. Nous suivons votre numéro de vol en temps réel. En cas de retard, le chauffeur adapte son heure d'arrivée sans aucun frais supplémentaire pour vous.",
+   "motsCles": [
+    "cdg",
+    "roissy",
+    "charles de gaulle",
+    "arrivée",
+    "retour",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-cdg-paris/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-cdg-paris-3",
+   "categorie": "cdg",
+   "question": "Le tarif inclut-il les bagages ?",
+   "reponse": "Oui. Le forfait inclut les bagages standards (valises cabine et soute). Précisez les bagages hors-gabarit (skis, vélos, poussettes) à la réservation.",
+   "motsCles": [
+    "cdg",
+    "roissy",
+    "charles de gaulle",
+    "arrivée",
+    "retour",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-cdg-paris/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-cdg-paris-4",
+   "categorie": "cdg",
+   "question": "Puis-je obtenir une facture TVA ?",
+   "reponse": "Oui, une facture TVA est disponible sur demande. Idéal pour les déplacements professionnels et les notes de frais.",
+   "motsCles": [
+    "cdg",
+    "roissy",
+    "charles de gaulle",
+    "arrivée",
+    "retour",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-cdg-paris/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-cdg-paris-5",
+   "categorie": "cdg",
+   "question": "Comment reconnaître un taxi officiel à CDG ?",
+   "reponse": "Un taxi agréé a un dispositif lumineux blanc sur le toit avec la mention TAXI, un numéro visible sur l'aile avant droite. Les taxis prennent en charge uniquement aux bornes officielles.",
+   "motsCles": [
+    "cdg",
+    "roissy",
+    "charles de gaulle",
+    "arrivée",
+    "retour",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-cdg-paris/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-cdg-paris-6",
+   "categorie": "cdg",
+   "question": "Y a-t-il un supplément si le chauffeur attend longtemps ?",
+   "reponse": "Non, dans le cadre d'une réservation avec suivi de vol, le forfait est tout inclus. Seul un supplément de réservation de 7€ peut s'appliquer si vous réservez à l'avance.",
+   "motsCles": [
+    "cdg",
+    "roissy",
+    "charles de gaulle",
+    "arrivée",
+    "retour",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-cdg-paris/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-paris-orly-1",
+   "categorie": "orly",
+   "question": "Quel est le prix d'un taxi Paris → Orly en 2026 ?",
+   "reponse": "Le forfait fixé par l'arrêté du 24 décembre 2025 est de 36€ depuis la rive gauche (5e, 6e, 7e, 13e, 14e et 15e arrondissements) et de 45€ depuis la rive droite (1er au 4e, 8e au 12e, 16e au 20e). Le prix ne dépend ni du trafic ni du temps de trajet. Le détail par quartier est sur la page tarifs 2026.",
+   "motsCles": [
+    "orly",
+    "aller",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-paris-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-paris-orly-2",
+   "categorie": "orly",
+   "question": "Le taxi pour Orly est-il plus cher la nuit ?",
+   "reponse": "Non. Le forfait aéroport est le même de jour comme de nuit, le week-end et les jours fériés : 36€ ou 45€ selon la rive de départ.",
+   "motsCles": [
+    "orly",
+    "aller",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-paris-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-paris-orly-3",
+   "categorie": "orly",
+   "question": "Combien de temps dure le trajet Paris → Orly en taxi ?",
+   "reponse": "25 à 30 minutes la nuit et le week-end, 30 à 40 minutes en journée, 45 à 60 minutes aux heures de pointe (8h-10h et 17h-20h en semaine). Orly est à 14 km au sud de Paris, par l'A6 ou l'A10.",
+   "motsCles": [
+    "orly",
+    "aller",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-paris-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-paris-orly-4",
+   "categorie": "orly",
+   "question": "Quel est le prix d'un taxi entre la tour Eiffel et Orly ?",
+   "reponse": "36€. La tour Eiffel est dans le 7e arrondissement, sur la rive gauche : c'est le forfait le plus bas. Le trajet dure 25 à 40 minutes hors heures de pointe.",
+   "motsCles": [
+    "orly",
+    "aller",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-paris-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-paris-orly-5",
+   "categorie": "orly",
+   "question": "Quels suppléments peuvent s'ajouter au forfait ?",
+   "reponse": "Trois suppléments réglementés : 4€ pour une réservation immédiate, 7€ pour une réservation à l'avance, et 5,50€ par passager à partir du 5e. Les bagages et les péages sont inclus.",
+   "motsCles": [
+    "orly",
+    "aller",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-paris-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-paris-orly-6",
+   "categorie": "orly",
+   "question": "Le forfait s'applique-t-il depuis la banlieue ?",
+   "reponse": "Non. Les forfaits aéroport concernent uniquement les adresses situées dans Paris. Depuis une commune de banlieue, la course est facturée au compteur.",
+   "motsCles": [
+    "orly",
+    "aller",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-paris-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-paris-orly-7",
+   "categorie": "orly",
+   "question": "Quelle est la différence entre Orly 1-2-3 et Orly 4 ?",
+   "reponse": "Orly 1, 2 et 3 (anciennement Orly Ouest) accueillent les vols intérieurs et une partie des vols internationaux. Orly 4 (anciennement Orly Sud) accueille la majorité des vols internationaux. Le terminal est indiqué sur le billet ; précisez-le à la réservation.",
+   "motsCles": [
+    "orly",
+    "aller",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-paris-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-orly-paris-1",
+   "categorie": "orly",
+   "question": "Quel est le prix d'un taxi Orly → Paris en 2026 ?",
+   "reponse": "36€ vers la rive gauche (5e, 6e, 7e, 13e, 14e et 15e arrondissements) et 45€ vers la rive droite (1er au 4e, 8e au 12e, 16e au 20e). Ce forfait est fixé par l'arrêté du 24 décembre 2025 et ne dépend pas du trafic.",
+   "motsCles": [
+    "orly",
+    "arrivée",
+    "retour",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-orly-paris/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-orly-paris-2",
+   "categorie": "orly",
+   "question": "Le prix est-il le même la nuit ?",
+   "reponse": "Oui. Le forfait Orly → Paris est identique de jour comme de nuit, le week-end et les jours fériés.",
+   "motsCles": [
+    "orly",
+    "arrivée",
+    "retour",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-orly-paris/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-orly-paris-3",
+   "categorie": "orly",
+   "question": "Où prendre le taxi officiel à Orly ?",
+   "reponse": "Bornes officielles : Orly 1-2-3 (niveau Arrivées, porte L) et Orly 4 (niveau Arrivées, porte I). Les taxis officiels sont signalés par un dispositif lumineux blanc sur le toit. Les rabatteurs à l'intérieur des terminaux ne sont pas des taxis officiels.",
+   "motsCles": [
+    "orly",
+    "arrivée",
+    "retour",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-orly-paris/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-orly-paris-4",
+   "categorie": "orly",
+   "question": "Combien coûte un taxi Orly → gare Montparnasse ?",
+   "reponse": "36€. La gare Montparnasse est sur la rive gauche (14e-15e). Le trajet dure 25 à 35 minutes hors heures de pointe. Détails sur la page taxi Montparnasse ↔ Orly.",
+   "motsCles": [
+    "orly",
+    "arrivée",
+    "retour",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-orly-paris/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-orly-paris-6",
+   "categorie": "orly",
+   "question": "Peut-on payer en espèces ?",
+   "reponse": "Oui : espèces, carte bancaire (obligatoire depuis 2016 pour tous les taxis parisiens) et virement. Facture disponible sur demande.",
+   "motsCles": [
+    "orly",
+    "arrivée",
+    "retour",
+    "prix",
+    "combien",
+    "tarif"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-orly-paris/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-orly-cdg-1",
+   "categorie": "orly",
+   "question": "Y a-t-il un forfait taxi entre Orly et CDG ?",
+   "reponse": "Non. Les forfaits officiels concernent uniquement les trajets entre Paris et un aéroport. Entre Orly et Roissy-Charles-de-Gaulle, la course est au compteur, selon le tarif réglementé.",
+   "motsCles": [
+    "orly",
+    "cdg",
+    "roissy",
+    "correspondance",
+    "transfert"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-orly-cdg/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-orly-cdg-2",
+   "categorie": "orly",
+   "question": "Combien de temps faut-il en taxi entre Orly et CDG ?",
+   "reponse": "45 à 50 minutes la nuit ou tôt le matin, 55 à 70 minutes en journée, plus de 75 minutes aux heures de pointe. Le trajet fait environ 50 km.",
+   "motsCles": [
+    "orly",
+    "cdg",
+    "roissy",
+    "correspondance",
+    "transfert"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-orly-cdg/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-orly-cdg-3",
+   "categorie": "orly",
+   "question": "Peut-on réserver un taxi Orly → CDG pour une correspondance ?",
+   "reponse": "Oui. Indiquez votre numéro de vol à l'arrivée : le chauffeur suit l'atterrissage et vous attend en zone Arrivées avec une pancarte à votre nom.",
+   "motsCles": [
+    "orly",
+    "cdg",
+    "roissy",
+    "correspondance",
+    "transfert"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-orly-cdg/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-orly-cdg-4",
+   "categorie": "orly",
+   "question": "Comment aller d'Orly à CDG en transports en commun ?",
+   "reponse": "Par l'Orlyval jusqu'à Antony, puis le RER B jusqu'à l'aéroport Charles-de-Gaulle, avec une correspondance.",
+   "motsCles": [
+    "orly",
+    "cdg",
+    "roissy",
+    "correspondance",
+    "transfert"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-orly-cdg/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-orly-cdg-5",
+   "categorie": "orly",
+   "question": "Quels suppléments peuvent s'ajouter ?",
+   "reponse": "4€ pour une réservation immédiate, 7€ pour une réservation à l'avance, et 5,50€ par passager à partir du 5e.",
+   "motsCles": [
+    "orly",
+    "cdg",
+    "roissy",
+    "correspondance",
+    "transfert"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-orly-cdg/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-montparnasse-orly-1",
+   "categorie": "gares",
+   "question": "Quel est le prix d'un taxi entre la gare Montparnasse et Orly ?",
+   "reponse": "36€, dans les deux sens. La gare Montparnasse est sur la rive gauche (14e-15e arrondissement), où s'applique le forfait aéroport le plus bas fixé par l'arrêté du 24 décembre 2025.",
+   "motsCles": [
+    "montparnasse",
+    "gare",
+    "orly",
+    "train"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-montparnasse-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-montparnasse-orly-2",
+   "categorie": "gares",
+   "question": "Combien de temps faut-il pour aller de Montparnasse à Orly en taxi ?",
+   "reponse": "25 à 35 minutes hors heures de pointe, 45 à 60 minutes entre 8h et 10h ou entre 17h et 20h en semaine. Le trajet fait environ 16 km.",
+   "motsCles": [
+    "montparnasse",
+    "gare",
+    "orly",
+    "train"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-montparnasse-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-montparnasse-orly-4",
+   "categorie": "gares",
+   "question": "Y a-t-il une navette Air France ou une navette gratuite entre Montparnasse et Orly ?",
+   "reponse": "Non. La navette Air France (Le Bus Direct) qui reliait Montparnasse à Orly a cessé de circuler le 1er avril 2020, et il n'existe pas de navette gratuite. Les solutions sans taxi passent par une correspondance : métro 4 puis ligne 14 à Châtelet, ou métro 6 puis ligne 14 à Bercy, jusqu'au terminus Aéroport d'Orly. L'Orlybus de Denfert-Rochereau ne circule plus depuis le 3 mars 2025.",
+   "motsCles": [
+    "montparnasse",
+    "gare",
+    "orly",
+    "train"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-montparnasse-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-montparnasse-orly-5",
+   "categorie": "gares",
+   "question": "Quels suppléments peuvent s'ajouter aux 36€ ?",
+   "reponse": "4€ pour une réservation immédiate, 7€ pour une réservation à l'avance, et 5,50€ par passager à partir du 5e. Bagages et péages inclus.",
+   "motsCles": [
+    "montparnasse",
+    "gare",
+    "orly",
+    "train"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-montparnasse-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-austerlitz-orly-1",
+   "categorie": "gares",
+   "question": "Quel est le prix d'un taxi entre la gare d'Austerlitz et Orly ?",
+   "reponse": "36€, dans les deux sens. La gare d'Austerlitz est dans le 13e arrondissement, sur la rive gauche, où s'applique le forfait aéroport le plus bas fixé par l'arrêté du 24 décembre 2025.",
+   "motsCles": [
+    "austerlitz",
+    "gare",
+    "orly",
+    "train"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-austerlitz-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-austerlitz-orly-2",
+   "categorie": "gares",
+   "question": "Combien de temps faut-il pour aller d'Austerlitz à Orly en taxi ?",
+   "reponse": "25 à 35 minutes hors heures de pointe, 45 à 60 minutes entre 8h et 10h ou entre 17h et 20h en semaine.",
+   "motsCles": [
+    "austerlitz",
+    "gare",
+    "orly",
+    "train"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-austerlitz-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-austerlitz-orly-4",
+   "categorie": "gares",
+   "question": "Peut-on aller d'Austerlitz à Orly en métro ?",
+   "reponse": "Oui, par le métro 14 depuis la gare de Lyon, à 10 minutes à pied de l'autre côté de la Seine. La ligne 14 dessert l'aéroport d'Orly sans correspondance depuis juin 2024.",
+   "motsCles": [
+    "austerlitz",
+    "gare",
+    "orly",
+    "train"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-austerlitz-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-gare-de-lyon-orly-1",
+   "categorie": "gares",
+   "question": "Quel est le prix d'un taxi entre la gare de Lyon et Orly ?",
+   "reponse": "45€, dans les deux sens. La gare de Lyon est dans le 12e arrondissement, sur la rive droite. Le forfait est fixé par l'arrêté du 24 décembre 2025.",
+   "motsCles": [
+    "gare de lyon",
+    "gare",
+    "orly",
+    "train"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-gare-de-lyon-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-gare-de-lyon-orly-2",
+   "categorie": "gares",
+   "question": "Combien de temps faut-il pour aller de la gare de Lyon à Orly en taxi ?",
+   "reponse": "25 à 40 minutes hors heures de pointe, 45 à 60 minutes entre 8h et 10h ou entre 17h et 20h en semaine.",
+   "motsCles": [
+    "gare de lyon",
+    "gare",
+    "orly",
+    "train"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-gare-de-lyon-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-gare-de-lyon-orly-4",
+   "categorie": "gares",
+   "question": "Y a-t-il un métro direct entre la gare de Lyon et Orly ?",
+   "reponse": "Oui. Le métro 14 relie la gare de Lyon à l'aéroport d'Orly sans correspondance depuis juin 2024.",
+   "motsCles": [
+    "gare de lyon",
+    "gare",
+    "orly",
+    "train"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-gare-de-lyon-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-gare-de-lyon-orly-5",
+   "categorie": "gares",
+   "question": "Quels suppléments peuvent s'ajouter aux 45€ ?",
+   "reponse": "4€ pour une réservation immédiate, 7€ pour une réservation à l'avance, et 5,50€ par passager à partir du 5e. Bagages et péages inclus.",
+   "motsCles": [
+    "gare de lyon",
+    "gare",
+    "orly",
+    "train"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-gare-de-lyon-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-ou-uber-aeroport-1",
+   "categorie": "comparer",
+   "question": "Uber est-il moins cher qu'un taxi pour aller à l'aéroport CDG ?",
+   "reponse": "En moyenne, oui pour un UberX : 41€ entre Paris et CDG sur le mois écoulé selon Uber, contre 56€ (rive droite) ou 65€ (rive gauche) pour le forfait taxi. Cette moyenne n'est pas un prix garanti : le prix Uber est calculé à chaque commande et augmente quand la demande est forte. Le forfait taxi, lui, est fixé par arrêté et ne change jamais.",
+   "motsCles": [
+    "uber",
+    "vtc",
+    "bolt",
+    "application"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-ou-uber-aeroport/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-ou-uber-aeroport-2",
+   "categorie": "comparer",
+   "question": "Le prix d'un Uber pour l'aéroport peut-il augmenter ?",
+   "reponse": "Oui. Uber calcule le prix au moment de la commande selon la demande : aux heures de pointe, lors d'une grève, d'un salon ou des grands départs, il peut dépasser nettement la moyenne. Le prix affiché à la commande est ensuite celui de la course.",
+   "motsCles": [
+    "uber",
+    "vtc",
+    "bolt",
+    "application"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-ou-uber-aeroport/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-ou-uber-aeroport-3",
+   "categorie": "comparer",
+   "question": "Un taxi peut-il facturer plus que le forfait aéroport ?",
+   "reponse": "Seulement trois suppléments sont autorisés : 4€ pour une réservation immédiate, 7€ pour une réservation à l'avance, et 5,50€ par passager à partir du 5e. Pas de supplément pour les bagages, la nuit, le dimanche ou les embouteillages. Le forfait est fixé par l'arrêté du 24 décembre 2025.",
+   "motsCles": [
+    "uber",
+    "vtc",
+    "bolt",
+    "application"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-ou-uber-aeroport/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-ou-uber-aeroport-4",
+   "categorie": "comparer",
+   "question": "Qu'est-ce que l'option Taxi dans l'application Uber ?",
+   "reponse": "Elle envoie un taxi parisien sous licence. Le forfait aéroport s'applique donc, avec le supplément de réservation. Uber affiche une moyenne de 62€ pour Paris - CDG et de 45€ pour Paris - Orly avec cette option.",
+   "motsCles": [
+    "uber",
+    "vtc",
+    "bolt",
+    "application"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-ou-uber-aeroport/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-ou-uber-aeroport-5",
+   "categorie": "comparer",
+   "question": "Le forfait taxi s'applique-t-il depuis La Défense ou la banlieue ?",
+   "reponse": "Non. Le forfait ne vaut que pour une adresse dans Paris. Depuis La Défense ou une commune de banlieue, le taxi roule au compteur. Pour ces trajets, comparer avec le prix annoncé par l'application est utile.",
+   "motsCles": [
+    "uber",
+    "vtc",
+    "bolt",
+    "application"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-ou-uber-aeroport/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-ou-ligne-14-orly-1",
+   "categorie": "comparer",
+   "question": "Combien coûte la ligne 14 pour aller à Orly ?",
+   "reponse": "14€ par personne avec le ticket Paris Région - Aéroports (7€ en tarif réduit), valable 2 heures sur le métro, le RER et les trains des zones 1 à 5. Le ticket métro classique n'est pas valable jusqu'à l'aéroport.",
+   "motsCles": [
+    "métro",
+    "ligne 14",
+    "bus",
+    "transports"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-ou-ligne-14-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-ou-ligne-14-orly-2",
+   "categorie": "comparer",
+   "question": "À partir de combien de voyageurs le taxi est-il moins cher que le métro pour Orly ?",
+   "reponse": "Depuis la rive gauche, le taxi réservé à l'avance coûte 43€ (forfait 36€ + 7€) : 14,33€ par personne à trois, 10,75€ à quatre, contre 14€ le ticket. Depuis la rive droite, 52€ (45€ + 7€) : 13€ par personne à quatre.",
+   "motsCles": [
+    "métro",
+    "ligne 14",
+    "bus",
+    "transports"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-ou-ligne-14-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-ou-ligne-14-orly-3",
+   "categorie": "comparer",
+   "question": "À quelle heure passe le premier métro 14 pour Orly ?",
+   "reponse": "Le métro parisien ouvre vers 5h30. Avec environ 25 minutes depuis Châtelet, on arrive à Orly vers 6h au plus tôt, trop tard pour un vol entre 6h et 7h. Les horaires exacts se vérifient sur l'application Bonjour RATP.",
+   "motsCles": [
+    "métro",
+    "ligne 14",
+    "bus",
+    "transports"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-ou-ligne-14-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-ou-ligne-14-orly-4",
+   "categorie": "comparer",
+   "question": "Combien de temps faut-il pour aller à Orly en métro 14 ?",
+   "reponse": "Environ 25 minutes depuis Châtelet et 40 minutes depuis Saint-Denis Pleyel, auxquelles s'ajoute le trajet jusqu'à une station de la ligne 14, souvent avec une correspondance. En taxi, comptez 25 à 45 minutes porte à porte selon la circulation.",
+   "motsCles": [
+    "métro",
+    "ligne 14",
+    "bus",
+    "transports"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-ou-ligne-14-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-ou-ligne-14-orly-5",
+   "categorie": "comparer",
+   "question": "L'Orlybus existe-t-il encore ?",
+   "reponse": "Non. L'Orlybus, qui reliait Denfert-Rochereau à Orly, ne circule plus depuis le 3 mars 2025. Depuis Paris, les transports en commun passent par la ligne 14 ou par le RER B puis l'Orlyval.",
+   "motsCles": [
+    "métro",
+    "ligne 14",
+    "bus",
+    "transports"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-ou-ligne-14-orly/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-ou-rer-b-cdg-1",
+   "categorie": "comparer",
+   "question": "Combien coûte le RER B pour aller à l'aéroport CDG ?",
+   "reponse": "14€ par personne avec le ticket Paris Région - Aéroports (7€ en tarif réduit), valable 2 heures. Le ticket métro classique n'est pas valable jusqu'à l'aéroport.",
+   "motsCles": [
+    "rer",
+    "rer b",
+    "bus",
+    "transports",
+    "grève",
+    "travaux"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-ou-rer-b-cdg/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-ou-rer-b-cdg-2",
+   "categorie": "comparer",
+   "question": "Le taxi est-il moins cher que le RER B à plusieurs ?",
+   "reponse": "Presque. Depuis la rive droite, le taxi réservé à l'avance coûte 63€ (forfait 56€ + 7€), soit 15,75€ par personne à quatre, contre 14€ le ticket : 7€ de plus au total pour quatre, porte à porte avec les bagages. Depuis la rive gauche, 72€, soit 18€ par personne à quatre.",
+   "motsCles": [
+    "rer",
+    "rer b",
+    "bus",
+    "transports",
+    "grève",
+    "travaux"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-ou-rer-b-cdg/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-ou-rer-b-cdg-3",
+   "categorie": "comparer",
+   "question": "Le RER B pour CDG est-il en travaux en ce moment ?",
+   "reponse": "Oui. Jusqu'en juin 2027, le RER B est interrompu en soirée à partir de 22h45 entre Châtelet - Les Halles et l'aéroport Charles-de-Gaulle, du lundi au vendredi sauf exceptions, avec des bus de remplacement au départ de Gare du Nord. Le taxi au forfait n'est pas concerné.",
+   "motsCles": [
+    "rer",
+    "rer b",
+    "bus",
+    "transports",
+    "grève",
+    "travaux"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-ou-rer-b-cdg/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-ou-rer-b-cdg-4",
+   "categorie": "comparer",
+   "question": "Le RoissyBus existe-t-il encore ?",
+   "reponse": "Non. Le RoissyBus, qui partait de l'Opéra, ne circule plus depuis le 1er mars 2026. Une ligne express part désormais de Saint-Denis Pleyel.",
+   "motsCles": [
+    "rer",
+    "rer b",
+    "bus",
+    "transports",
+    "grève",
+    "travaux"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-ou-rer-b-cdg/"
+    }
+   ]
+  },
+  {
+   "id": "taxi-ou-rer-b-cdg-5",
+   "categorie": "comparer",
+   "question": "Que faire en cas de grève du RER B pour aller à CDG ?",
+   "reponse": "Réserver un taxi la veille. Le forfait reste le même pendant une grève : 56€ depuis la rive droite, 65€ depuis la rive gauche, plus 7€ de réservation à l'avance. Les jours de grève, les prix des applications de chauffeur privé montent avec la demande, le forfait taxi ne bouge pas.",
+   "motsCles": [
+    "rer",
+    "rer b",
+    "bus",
+    "transports",
+    "grève",
+    "travaux"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/taxi-ou-rer-b-cdg/"
+    }
+   ]
+  }
+ ],
+ "sortie": {
+  "label": "Réserver",
+  "href": "/reservation/"
+ },
+ "contacts": [
+  {
+   "label": "WhatsApp",
+   "href": "https://wa.me/33761466823?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20taxi."
+  },
+  {
+   "label": "Appeler",
+   "href": "tel:+33761466823"
+  }
+ ],
+ "relance": {
+  "apres": 3,
+  "texte": "Pour une réponse directe, écrivez-nous sur WhatsApp ou appelez-nous.",
+  "contacts": [
+   {
+    "label": "WhatsApp",
+    "href": "https://wa.me/33761466823?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20taxi."
+   },
+   {
+    "label": "Appeler",
+    "href": "tel:+33761466823"
+   }
+  ]
+ },
+ "textes": {
+  "sousTitre": "Réponses préparées par toAirport."
+ },
+ "theme": {
+  "accent": "#c9a96e",
+  "surAccent": "#0a0a0b",
+  "fond": "#111114",
+  "carte": "#16161a",
+  "texte": "#f5f4f0",
+  "ombre": "#000000",
+  "lien": "#e2c48a",
+  "rayon": 2,
+  "police": "'DM Sans', sans-serif",
+  "policeTitre": "'Cormorant Garamond', Georgia, serif"
+ },
+ "position": {
+  "cote": "gauche",
+  "bas": 24,
+  "basMobile": 16,
+  "seuilMobile": 640
+ }
+}

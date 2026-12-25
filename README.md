@@ -20,11 +20,12 @@ Site statique (HTML/CSS/JS sans build) de réservation de taxi entre Paris et le
 | `assets/anim.js`, `assets/vendor/gsap/` | Mouvement (voir « Images et mouvement ») |
 | `assets/images/`, `scripts/` | Images d'ambiance et leur génération (voir « Images et mouvement ») |
 | `assets/logo/`, `favicon.*`, `apple-touch-icon.png`, `assets/og-image.jpg` | Logo et ses déclinaisons, générés par `npm run logo` (voir « Logo ») |
+| `assets/chatbot.js`, `chatbot.json`, `en/chatbot.json`, `scripts/chatbot.mjs` | Chatbot de questions fréquentes (voir « Chatbot ») |
 | `assets/prix.js` | Calculateur de prix des formulaires et grille tarifaire `TARIFS` (voir « Calculateur de prix ») |
 | `server/server.mjs` | Serveur de production : sert les pages, en-têtes de sécurité, redirections, `POST /api/reservation` |
 | `server/reservation.mjs` | Traitement d'une demande : alerte WhatsApp puis emails (opérateur et client) via SMTP OVH |
 | `server/whatsapp.mjs` | Alerte WhatsApp à l'opérateur (API Cloud de Meta) et calcul du délai avant prise en charge (voir « Alerte WhatsApp ») |
-| `server/server.test.mjs` | Tests du serveur et de la réservation (`npm test`) |
+| `server/server.test.mjs`, `scripts/chatbot.test.mjs` | Tests du serveur, de la réservation et du chatbot (`npm test`) |
 | `Dockerfile` | Image construite par Coolify (Node 22, `npm ci --omit=dev`, fichiers internes retirés) |
 | `sitemap.xml`, `robots.txt` | Référencement |
 | `llms.txt` | Résumé du site pour les assistants IA (format [llmstxt.org](https://llmstxt.org)) : faits clés (forfaits, rives, suppléments, contact) et liens vers chaque page. À tenir à jour avec les tarifs, et à chaque page ajoutée ou retirée du sitemap. Signalé en commentaire dans `robots.txt` (aucune directive standard n'existe pour lui). Vérifié par `npm test` et `npm run check:live`. |
@@ -35,6 +36,16 @@ Variables d'environnement de la ressource Coolify (modèle dans `.env.example`) 
 ## Contact WhatsApp
 
 Bouton flottant `.wa-float` en bas à droite de toutes les pages, plus un lien « WhatsApp » dans la colonne Contact du pied de page : `https://wa.me/33761466823` avec un message prérempli (français, ou anglais sur les pages `en/`). Une nouvelle page doit reprendre le bloc `<a class="wa-float" …>` placé avant les scripts.
+
+## Chatbot
+
+Bouton « Une question ? » en bas à gauche de toutes les pages (le coin droit est pris par `.wa-float`). Il ouvre les questions fréquentes déjà publiées, rangées par sujet, avec une recherche par mots. Aucune IA, aucun service tiers, aucun cookie : tout se passe dans le navigateur. Après trois échanges, ou dès que le visiteur demande un contact, il propose WhatsApp et le téléphone.
+
+- **Widget** : `assets/chatbot.js`, copie du module `chatbot` du dépôt `claude-modules`. Mise à jour : `npm run chatbot:maj` (chemin du module en argument s'il n'est pas dans `../../claudecode/claude-modules/chatbot`), puis commit.
+- **Contenu** : `chatbot.json` (pages françaises) et `en/chatbot.json` (pages anglaises), écrits par `npm run chatbot`. Le script `scripts/chatbot.mjs` relit le bloc JSON-LD `FAQPage` de chaque page et n'écrit aucune réponse lui-même. **Corriger une réponse ou un tarif = corriger la page, puis relancer `npm run chatbot`** ; `npm test` échoue si un fichier est en retard sur les pages.
+- **Nouvelle page avec une FAQ** : l'ajouter à `PAGES` dans `scripts/chatbot.mjs` (sujet et mots que tape un visiteur pour ce trajet), sinon `npm test` échoue. Un intitulé posé sur plusieurs pages n'apparaît qu'une fois, avec la réponse de la première page de la liste.
+- **Nouvelle page** : reprendre la balise `<script src="/assets/chatbot.js" data-config="/chatbot.json" defer></script>` après `anim.js` (`/en/chatbot.json` sur une page anglaise). Vérifié par `npm test`.
+- Thème (or sur noir, polices du site) et position : objet `theme` et `position` du même script.
 
 ## Suivi des réservations
 

@@ -1,0 +1,311 @@
+{
+ "categories": [
+  {
+   "id": "fares",
+   "label": "Fares"
+  },
+  {
+   "id": "cdg",
+   "label": "CDG airport"
+  },
+  {
+   "id": "orly",
+   "label": "Orly airport"
+  }
+ ],
+ "questions": [
+  {
+   "id": "en-paris-airport-taxi-fares-1",
+   "categorie": "fares",
+   "question": "How much is a taxi from CDG to Paris in 2026?",
+   "reponse": "€56 to the Right Bank (1st-4th, 8th-12th, 16th-20th arrondissements) and €65 to the Left Bank (5th-7th, 13th-15th). Same price in both directions, day and night.",
+   "motsCles": [
+    "fare",
+    "fares",
+    "price",
+    "cost"
+   ],
+   "liens": [
+    {
+     "label": "Read the page",
+     "href": "/en/paris-airport-taxi-fares/"
+    }
+   ]
+  },
+  {
+   "id": "en-paris-airport-taxi-fares-2",
+   "categorie": "fares",
+   "question": "How much is a taxi from Orly to Paris in 2026?",
+   "reponse": "€36 to the Left Bank (5th-7th, 13th-15th arrondissements) and €45 to the Right Bank (1st-4th, 8th-12th, 16th-20th). Same price in both directions, day and night.",
+   "motsCles": [
+    "fare",
+    "fares",
+    "price",
+    "cost"
+   ],
+   "liens": [
+    {
+     "label": "Read the page",
+     "href": "/en/paris-airport-taxi-fares/"
+    }
+   ]
+  },
+  {
+   "id": "en-paris-airport-taxi-fares-3",
+   "categorie": "fares",
+   "question": "Is the taxi fare higher at night?",
+   "reponse": "No. The airport flat fares are the same day and night, on weekends and public holidays.",
+   "motsCles": [
+    "fare",
+    "fares",
+    "price",
+    "cost"
+   ],
+   "liens": [
+    {
+     "label": "Read the page",
+     "href": "/en/paris-airport-taxi-fares/"
+    }
+   ]
+  },
+  {
+   "id": "en-paris-airport-taxi-fares-4",
+   "categorie": "fares",
+   "question": "Are tips included?",
+   "reponse": "The fare is all-inclusive. Tipping is not expected in Paris taxis; rounding up is common for good service.",
+   "motsCles": [
+    "fare",
+    "fares",
+    "price",
+    "cost"
+   ],
+   "liens": [
+    {
+     "label": "Read the page",
+     "href": "/en/paris-airport-taxi-fares/"
+    }
+   ]
+  },
+  {
+   "id": "en-paris-airport-taxi-fares-5",
+   "categorie": "fares",
+   "question": "Is there a flat fare between Orly and CDG?",
+   "reponse": "No. Between the two airports the taxi runs on the meter. See the Orly ↔ CDG page (in French).",
+   "motsCles": [
+    "fare",
+    "fares",
+    "price",
+    "cost"
+   ],
+   "liens": [
+    {
+     "label": "Read the page",
+     "href": "/en/paris-airport-taxi-fares/"
+    }
+   ]
+  },
+  {
+   "id": "en-cdg-airport-taxi-1",
+   "categorie": "cdg",
+   "question": "How much is a taxi from CDG to Paris?",
+   "reponse": "€56 to the Right Bank (1st-4th, 8th-12th, 16th-20th arrondissements) and €65 to the Left Bank (5th-7th, 13th-15th). It is a flat fare set by law: the meter does not apply.",
+   "motsCles": [
+    "cdg",
+    "roissy",
+    "charles de gaulle"
+   ],
+   "liens": [
+    {
+     "label": "Read the page",
+     "href": "/en/cdg-airport-taxi/"
+    }
+   ]
+  },
+  {
+   "id": "en-cdg-airport-taxi-2",
+   "categorie": "cdg",
+   "question": "How much is a taxi from CDG to the Eiffel Tower?",
+   "reponse": "€65. The Eiffel Tower is in the 7th arrondissement, on the Left Bank.",
+   "motsCles": [
+    "cdg",
+    "roissy",
+    "charles de gaulle"
+   ],
+   "liens": [
+    {
+     "label": "Read the page",
+     "href": "/en/cdg-airport-taxi/"
+    }
+   ]
+  },
+  {
+   "id": "en-cdg-airport-taxi-3",
+   "categorie": "cdg",
+   "question": "Where do I meet my driver at CDG?",
+   "reponse": "Your driver waits in the arrivals area of your terminal with a sign showing your name. Give us your flight number: we track the landing, delays included, at no extra cost.",
+   "motsCles": [
+    "cdg",
+    "roissy",
+    "charles de gaulle"
+   ],
+   "liens": [
+    {
+     "label": "Read the page",
+     "href": "/en/cdg-airport-taxi/"
+    }
+   ]
+  },
+  {
+   "id": "en-cdg-airport-taxi-4",
+   "categorie": "cdg",
+   "question": "How do I recognise an official Paris taxi?",
+   "reponse": "An official taxi has a \"TAXI PARISIEN\" roof light, a meter and a licence number. Ignore drivers who approach you inside the terminal: they are not official taxis.",
+   "motsCles": [
+    "cdg",
+    "roissy",
+    "charles de gaulle"
+   ],
+   "liens": [
+    {
+     "label": "Read the page",
+     "href": "/en/cdg-airport-taxi/"
+    }
+   ]
+  },
+  {
+   "id": "en-cdg-airport-taxi-5",
+   "categorie": "cdg",
+   "question": "Is the fare the same at night?",
+   "reponse": "Yes. The flat fare is the same day and night, on weekends and public holidays.",
+   "motsCles": [
+    "cdg",
+    "roissy",
+    "charles de gaulle"
+   ],
+   "liens": [
+    {
+     "label": "Read the page",
+     "href": "/en/cdg-airport-taxi/"
+    }
+   ]
+  },
+  {
+   "id": "en-orly-airport-taxi-1",
+   "categorie": "orly",
+   "question": "How much is a taxi from Orly to Paris?",
+   "reponse": "€36 to the Left Bank (5th-7th, 13th-15th arrondissements) and €45 to the Right Bank (all other arrondissements). It is a flat fare set by law: the meter does not apply.",
+   "motsCles": [
+    "orly"
+   ],
+   "liens": [
+    {
+     "label": "Read the page",
+     "href": "/en/orly-airport-taxi/"
+    }
+   ]
+  },
+  {
+   "id": "en-orly-airport-taxi-2",
+   "categorie": "orly",
+   "question": "How much is a taxi from Orly to the Eiffel Tower?",
+   "reponse": "€36. The Eiffel Tower is in the 7th arrondissement, on the Left Bank.",
+   "motsCles": [
+    "orly"
+   ],
+   "liens": [
+    {
+     "label": "Read the page",
+     "href": "/en/orly-airport-taxi/"
+    }
+   ]
+  },
+  {
+   "id": "en-orly-airport-taxi-3",
+   "categorie": "orly",
+   "question": "Where do I meet my driver at Orly?",
+   "reponse": "Your driver waits in the arrivals hall with a sign showing your name. Give us your flight number: we track the landing, delays included, at no extra cost.",
+   "motsCles": [
+    "orly"
+   ],
+   "liens": [
+    {
+     "label": "Read the page",
+     "href": "/en/orly-airport-taxi/"
+    }
+   ]
+  },
+  {
+   "id": "en-orly-airport-taxi-4",
+   "categorie": "orly",
+   "question": "Can I pay by card?",
+   "reponse": "Yes. Every Paris taxi must accept card payment. Cash is also accepted and a receipt is available on request.",
+   "motsCles": [
+    "orly"
+   ],
+   "liens": [
+    {
+     "label": "Read the page",
+     "href": "/en/orly-airport-taxi/"
+    }
+   ]
+  }
+ ],
+ "sortie": {
+  "label": "Book on WhatsApp",
+  "href": "https://wa.me/33761466823?text=Hello%2C%20I%20would%20like%20to%20book%20a%20taxi."
+ },
+ "contacts": [
+  {
+   "label": "Call",
+   "href": "tel:+33761466823"
+  }
+ ],
+ "relance": {
+  "apres": 3,
+  "texte": "For a direct answer, message us on WhatsApp or call us.",
+  "contacts": [
+   {
+    "label": "WhatsApp",
+    "href": "https://wa.me/33761466823?text=Hello%2C%20I%20would%20like%20to%20book%20a%20taxi."
+   },
+   {
+    "label": "Call",
+    "href": "tel:+33761466823"
+   }
+  ]
+ },
+ "textes": {
+  "bouton": "A question?",
+  "titre": "Frequent questions",
+  "sousTitre": "Answers prepared by toAirport.",
+  "accueil": "Hello. Pick a topic or type your question.",
+  "choisirQuestion": "Questions on this topic:",
+  "questionsProches": "Related questions:",
+  "aucuneReponse": "No prepared answer matches this question.",
+  "autresSujets": "Other topics",
+  "suite": "Another question?",
+  "enSavoirPlus": "Learn more",
+  "champ": "Type a question",
+  "envoyer": "Send",
+  "ouvrir": "Open frequent questions",
+  "fermer": "Close"
+ },
+ "theme": {
+  "accent": "#c9a96e",
+  "surAccent": "#0a0a0b",
+  "fond": "#111114",
+  "carte": "#16161a",
+  "texte": "#f5f4f0",
+  "ombre": "#000000",
+  "lien": "#e2c48a",
+  "rayon": 2,
+  "police": "'DM Sans', sans-serif",
+  "policeTitre": "'Cormorant Garamond', Georgia, serif"
+ },
+ "position": {
+  "cote": "gauche",
+  "bas": 24,
+  "basMobile": 16,
+  "seuilMobile": 640
+ }
+}
