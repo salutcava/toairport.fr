@@ -64,7 +64,7 @@ const SUJETS = {
 const LIBELLES = {
   fr: {
     lire: 'Lire la page',
-    sortie: { label: 'Réserver', href: '/reservation/' },
+    sortie: { label: 'Réserver', href: '/reservation/', icone: 'calendrier' },
     contacts: [
       { label: 'WhatsApp', href: `${WHATSAPP}?text=${encodeURIComponent('Bonjour, je souhaite réserver un taxi.')}` },
       { label: 'Appeler', href: TELEPHONE },
