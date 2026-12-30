@@ -47,6 +47,10 @@ Bouton « Une question ? » en bas à gauche de toutes les pages (le coin droit 
 - **Nouvelle page** : reprendre la balise `<script src="/assets/chatbot.js" data-config="/chatbot.json" defer></script>` après `anim.js` (`/en/chatbot.json` sur une page anglaise). Vérifié par `npm test`.
 - Thème (or sur noir, polices du site) et position : objet `theme` et `position` du même script.
 
+## Mesure d'audience
+
+Balise Umami (`https://stats.olivierlam.fr`, auto-hébergé, sans cookie) après `chatbot.js` sur toutes les pages, françaises et anglaises. `data-domains="toairport.fr"` écarte le local et l'adresse d'essai. **Nouvelle page** : reprendre la balise ; vérifié par `npm test`. Le registre des sites et le contrôle en ligne vivent dans `claude-modules/mesure`.
+
 ## Suivi des réservations
 
 Chaque demande reçoit une référence `TA-AAMMJJ-XXXX`, reprise dans l'objet des deux emails. L'email opérateur a pour objet `[Réservation TA-...]` et se termine par un bloc « Suivi » : page d'origine du formulaire (`page`, envoyée par `assets/main.js`) et langue (`lang`, lue sur `<html lang>`). Compter les réservations du mois = compter les emails `[Réservation` reçus ; la page d'origine dit quelles pages convertissent.

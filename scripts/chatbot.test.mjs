@@ -69,3 +69,10 @@ test('chaque page charge le widget avec la configuration de sa langue', () => {
   }
   assert.match(readFileSync(path.join(RACINE, 'assets/chatbot.js'), 'utf8'), /^\/\* chatbot \d+\.\d+\.\d+/);
 });
+
+test("chaque page porte une seule balise de mesure d'audience", () => {
+  for (const page of pagesDuSite()) {
+    const html = readFileSync(path.join(RACINE, page, 'index.html'), 'utf8');
+    assert.equal(html.split('https://stats.olivierlam.fr/script.js').length - 1, 1, page);
+  }
+});
