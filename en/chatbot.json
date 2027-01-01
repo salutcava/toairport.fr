@@ -105,6 +105,24 @@
    ]
   },
   {
+   "id": "en-paris-airport-taxi-fares-6",
+   "categorie": "fares",
+   "question": "Does my driver speak English?",
+   "reponse": "Yes. Every driver speaks English and French, from pickup to drop-off.",
+   "motsCles": [
+    "fare",
+    "fares",
+    "price",
+    "cost"
+   ],
+   "liens": [
+    {
+     "label": "Read the page",
+     "href": "/en/paris-airport-taxi-fares/"
+    }
+   ]
+  },
+  {
    "id": "en-cdg-airport-taxi-1",
    "categorie": "cdg",
    "question": "How much is a taxi from CDG to Paris?",

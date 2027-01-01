@@ -32,6 +32,8 @@ Les deux se régénèrent avec `npm run logo` (voir la section « Logo » du REA
 
 toAirport ne possède ni flotte ni chauffeurs : la description ne doit jamais parler de « nos véhicules » ou de « notre flotte ».
 
+Langues : tous les chauffeurs parlent français et anglais. À reporter dans la description à sa prochaine réécriture et dans les posts destinés aux visiteurs.
+
 ## Services (onglet Services, avec prix)
 
 Saisis dans la catégorie « Service de taxi », chacun avec une description qui reprend le forfait, le sens et « bagages et péages inclus ».

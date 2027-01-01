@@ -33,7 +33,8 @@
   "url": "https://toairport.fr/en/paris-airport-taxi-fares/",
   "description": "Official 2026 flat taxi fares between Paris and its airports: CDG €56 or €65, Orly €36 or €45, day and night, set by the French decree of 24 December 2025.",
   "areaServed": "Paris",
-  "inLanguage": "en"
+  "inLanguage": "en",
+  "availableChannel": {"@type": "ServiceChannel", "availableLanguage": ["fr", "en"]}
 }
   </script>
   <script type="application/ld+json">
@@ -91,6 +92,14 @@
         "@type": "Answer",
         "text": "No. Between the two airports the taxi runs on the meter. See the Orly ↔ CDG page (in French)."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Does my driver speak English?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Every driver speaks English and French, from pickup to drop-off."
+      }
     }
   ]
 }
@@ -115,7 +124,7 @@
     <div>
       <div class="page-hero-badge">Official flat fares 2026</div>
       <h1 class="page-hero-title">Paris airport<br/><em>taxi fares 2026</em></h1>
-      <p class="page-hero-desc">Every licensed Paris taxi must charge the same flat fare between Paris and CDG or Orly, day and night. The price depends only on which bank of the Seine your address is on.</p>
+      <p class="page-hero-desc">Every licensed Paris taxi must charge the same flat fare between Paris and CDG or Orly, day and night. The price depends only on which bank of the Seine your address is on. Every driver speaks English.</p>
       <div style="display:flex;gap:1rem;flex-wrap:wrap;">
         <a href="#booking-form" class="btn-primary">Book this ride</a>
         <a href="/en/orly-airport-taxi/" class="btn-ghost">Orly airport taxi</a>
@@ -235,6 +244,7 @@
     <div class="faq-item"><div class="faq-question"><span>Is the taxi fare higher at night?</span><span class="faq-icon">+</span></div><div class="faq-answer">No. The airport flat fares are the same day and night, on weekends and public holidays.</div></div>
     <div class="faq-item"><div class="faq-question"><span>Are tips included?</span><span class="faq-icon">+</span></div><div class="faq-answer">The fare is all-inclusive. Tipping is not expected in Paris taxis; rounding up is common for good service.</div></div>
     <div class="faq-item"><div class="faq-question"><span>Is there a flat fare between Orly and CDG?</span><span class="faq-icon">+</span></div><div class="faq-answer">No. Between the two airports the taxi runs on the meter. See the <a href="/taxi-orly-cdg/">Orly ↔ CDG page</a> (in French).</div></div>
+    <div class="faq-item"><div class="faq-question"><span>Does my driver speak English?</span><span class="faq-icon">+</span></div><div class="faq-answer">Yes. Every driver speaks English and French, from pickup to drop-off.</div></div>
   </div>
 </section>
 

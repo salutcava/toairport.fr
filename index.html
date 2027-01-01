@@ -32,7 +32,8 @@
     "areaServed": ["Paris", "Île-de-France"],
     "description": "Taxis parisiens sous licence pour transferts aéroports CDG et Orly depuis Paris",
     "priceRange": "36€-65€",
-    "openingHours": "Mo-Su 00:00-24:00"
+    "openingHours": "Mo-Su 00:00-24:00",
+    "availableChannel": {"@type": "ServiceChannel", "availableLanguage": ["fr", "en"]}
   }
   </script>
 </head>
@@ -57,14 +58,14 @@
   <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.015) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.015) 1px,transparent 1px);background-size:60px 60px;pointer-events:none;z-index:0;"></div>
 
   <div class="hero-content">
-    <div class="hero-badge">Taxis parisiens sous licence · Paris</div>
+    <div class="hero-badge">Taxis parisiens sous licence · FR / EN</div>
     <h1 style="font-family:var(--font-display);font-size:clamp(3rem,5vw,5rem);font-weight:400;line-height:1.05;letter-spacing:-0.01em;margin-bottom:1.8rem;">
       Votre transfert<br/><em style="font-style:italic;color:var(--gold)">aéroport</em><br/>sans surprise.
     </h1>
     <p style="font-size:0.95rem;color:var(--muted);max-width:400px;line-height:1.8;margin-bottom:3rem;">
       CDG, Orly - tarifs forfaitaires réglementés 2026.<br/>
-      Chauffeur professionnel, ponctualité garantie,<br/>
-      disponible 24h/24 et 7j/7.
+      Chauffeur professionnel, français et anglais,<br/>
+      ponctualité garantie, 24h/24 et 7j/7.
     </p>
     <div style="display:flex;align-items:center;gap:1.5rem;">
       <a href="/reservation/" class="btn-primary">Réserver maintenant</a>
@@ -215,6 +216,7 @@
         <li><span class="check">✓</span><div><strong style="font-size:0.88rem">Tarif fixe garanti</strong><br/><span style="font-size:0.78rem;color:var(--muted)">Le prix affiché est le prix final - pas de compteur, pas de mauvaise surprise.</span></div></li>
         <li><span class="check">✓</span><div><strong style="font-size:0.88rem">Ponctualité garantie</strong><br/><span style="font-size:0.78rem;color:var(--muted)">Votre chauffeur arrive à l'heure convenue. En cas d'imprévu, vous êtes prévenu immédiatement.</span></div></li>
         <li><span class="check">✓</span><div><strong style="font-size:0.88rem">Suivi de vol inclus</strong><br/><span style="font-size:0.78rem;color:var(--muted)">Votre vol est suivi en temps réel. Aucun frais d'attente si votre avion est retardé.</span></div></li>
+        <li><span class="check">✓</span><div><strong style="font-size:0.88rem">Chauffeurs bilingues</strong><br/><span style="font-size:0.78rem;color:var(--muted)">Français et anglais, de la prise en charge à l'arrivée.</span></div></li>
         <li><span class="check">✓</span><div><strong style="font-size:0.88rem">Paiement multiple</strong><br/><span style="font-size:0.78rem;color:var(--muted)">Carte bancaire, espèces, virement. Facture disponible sur demande.</span></div></li>
         <li><span class="check">✓</span><div><strong style="font-size:0.88rem">Réservation simple</strong><br/><span style="font-size:0.78rem;color:var(--muted)">En ligne, par téléphone ou SMS. Confirmation immédiate.</span></div></li>
       </ul>

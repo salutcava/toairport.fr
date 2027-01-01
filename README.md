@@ -163,6 +163,8 @@ Trois pages sous `en/`, chacune appariée à une page française par `hreflang` 
 
 Toutes les pages françaises ont un lien « English » dans le menu, vers la page anglaise la plus proche. Les pages anglaises ont `<html lang="en">` : le formulaire y affiche ses messages en anglais et le client reçoit l'email de confirmation en anglais. Toute modification de tarif ou de FAQ sur une page appariée se reporte sur sa jumelle. Ajouter une page anglaise = l'ajouter au tableau, aux balises `hreflang` des deux pages, au menu et au pied de page anglais, et au sitemap.
 
+**Langues des chauffeurs.** Le site annonce que tous les chauffeurs parlent français et anglais, sur chaque course. La mention vit à cinq endroits, à modifier ensemble si une langue s'ajoute : le bandeau, le texte d'en-tête et le bloc « Pourquoi nous choisir ? » de l'accueil ; la phrase d'en-tête des trois pages anglaises ; la question « Le chauffeur parle-t-il anglais ? » / « Does my driver speak English? » des FAQ (réservation, CDG → Paris, Orly → Paris, pages anglaises), reprise par le chatbot ; `availableChannel.availableLanguage` du JSON-LD `TaxiService` (accueil et pages anglaises) ; `llms.txt`.
+
 ## Ajouter une page gare
 
 Modèle : `taxi-montparnasse-orly/index.html`. Une page par gare et par aéroport, URL `taxi-<gare>-<aeroport>/`. Chaque page doit dire quelque chose de propre à sa gare (accès, alternatives réelles en transports, comparaison avec la gare voisine) : des pages quasi identiques sont traitées comme des pages satellites par Google et pénalisent tout le site. Ne créer une page que si Search Console montre de la demande sur la gare.

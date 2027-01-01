@@ -180,6 +180,25 @@
    ]
   },
   {
+   "id": "reservation-4",
+   "categorie": "tarifs",
+   "question": "Le chauffeur parle-t-il anglais ?",
+   "reponse": "Oui. Tous les chauffeurs parlent français et anglais, de la prise en charge à l'arrivée.",
+   "motsCles": [
+    "réserver",
+    "réservation",
+    "commander",
+    "annulation",
+    "acompte"
+   ],
+   "liens": [
+    {
+     "label": "Lire la page",
+     "href": "/reservation/"
+    }
+   ]
+  },
+  {
    "id": "taxi-paris-cdg-1",
    "categorie": "cdg",
    "question": "Le tarif est-il identique de nuit ?",
