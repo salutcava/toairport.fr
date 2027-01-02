@@ -1,12 +1,12 @@
 # toAirport.fr
 
-> Réservation de taxi entre Paris et les aéroports Paris-Charles-de-Gaulle (CDG, Roissy) et Paris-Orly, au forfait officiel 2026, jour et nuit, 24h/24. toAirport.fr est une plateforme qui met en relation avec des chauffeurs de taxi indépendants : elle n'a pas de flotte propre.
+> Réservation de taxi entre Paris et les aéroports Paris-Charles-de-Gaulle (CDG, Roissy) et Paris-Orly, au forfait officiel 2027, jour et nuit, 24h/24. toAirport.fr est une plateforme qui met en relation avec des chauffeurs de taxi indépendants : elle n'a pas de flotte propre.
 
 ## Faits clés
 
-- Forfaits officiels 2026 des taxis parisiens, fixés par l'arrêté du 24 décembre 2025 (https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053228231), identiques dans les deux sens :
-  - CDG ↔ Paris rive droite : 56 €. CDG ↔ Paris rive gauche : 65 €.
-  - Orly ↔ Paris rive gauche : 36 €. Orly ↔ Paris rive droite : 45 €.
+- Forfaits officiels 2027 des taxis parisiens, fixés par l'arrêté du 23 décembre 2026 (https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347805), identiques dans les deux sens :
+  - CDG ↔ Paris rive droite : 57 €. CDG ↔ Paris rive gauche : 67 €.
+  - Orly ↔ Paris rive gauche : 36 €. Orly ↔ Paris rive droite : 47 €.
 - Rive droite : arrondissements 1 à 4, 8 à 12, 16 à 20. Rive gauche : 5 à 7, 13 à 15.
 - Les forfaits ne s'appliquent qu'aux adresses dans Paris. Hors Paris, et entre Orly et CDG, la course est au compteur.
 - Tous les chauffeurs parlent français et anglais.
@@ -17,13 +17,13 @@
 
 ## Tarifs
 
-- [Tarifs taxi aéroports Paris 2026](https://toairport.fr/tarifs/): tous les forfaits CDG et Orly, la carte des rives, les suppléments.
+- [Tarifs taxi aéroports Paris 2027](https://toairport.fr/tarifs/): tous les forfaits CDG et Orly, la carte des rives, les suppléments.
 
 ## Trajets
 
-- [Taxi Paris → CDG](https://toairport.fr/taxi-paris-cdg/): forfait 56 € ou 65 €, durée, conseils de départ.
+- [Taxi Paris → CDG](https://toairport.fr/taxi-paris-cdg/): forfait 57 € ou 67 €, durée, conseils de départ.
 - [Taxi CDG → Paris](https://toairport.fr/taxi-cdg-paris/): bornes taxi par terminal, prise en charge avec pancarte.
-- [Taxi Paris → Orly](https://toairport.fr/taxi-paris-orly/): forfait 36 € ou 45 €, prix depuis chaque gare.
+- [Taxi Paris → Orly](https://toairport.fr/taxi-paris-orly/): forfait 36 € ou 47 €, prix depuis chaque gare.
 - [Taxi Orly → Paris](https://toairport.fr/taxi-orly-paris/): bornes taxi, durée, suivi de vol.
 - [Taxi Orly ↔ CDG](https://toairport.fr/taxi-orly-cdg/): transfert entre aéroports, sans forfait, course au compteur.
 
@@ -31,7 +31,7 @@
 
 - [Taxi gare Montparnasse ↔ Orly](https://toairport.fr/taxi-montparnasse-orly/): forfait 36 €.
 - [Taxi gare d'Austerlitz ↔ Orly](https://toairport.fr/taxi-austerlitz-orly/): forfait 36 €.
-- [Taxi gare de Lyon ↔ Orly](https://toairport.fr/taxi-gare-de-lyon-orly/): forfait 45 €.
+- [Taxi gare de Lyon ↔ Orly](https://toairport.fr/taxi-gare-de-lyon-orly/): forfait 47 €.
 
 ## Comparatifs
 
@@ -45,9 +45,9 @@
 
 ## English
 
-- [Paris airport taxi fares](https://toairport.fr/en/paris-airport-taxi-fares/): official 2026 flat fares for CDG and Orly.
-- [CDG airport taxi](https://toairport.fr/en/cdg-airport-taxi/): Paris ↔ CDG, €56 or €65.
-- [Orly airport taxi](https://toairport.fr/en/orly-airport-taxi/): Paris ↔ Orly, €36 or €45.
+- [Paris airport taxi fares](https://toairport.fr/en/paris-airport-taxi-fares/): official 2027 flat fares for CDG and Orly.
+- [CDG airport taxi](https://toairport.fr/en/cdg-airport-taxi/): Paris ↔ CDG, €57 or €67.
+- [Orly airport taxi](https://toairport.fr/en/orly-airport-taxi/): Paris ↔ Orly, €36 or €47.
 
 ## Optional
 

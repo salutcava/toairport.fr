@@ -59,19 +59,29 @@ Le client reçoit l'email en anglais si le formulaire est sur une page `lang="en
 
 ## Tarifs de référence
 
-Arrêté du 24 décembre 2025 relatif aux tarifs des courses de taxi pour 2026 ([Légifrance](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053228231)).
+Arrêté du 23 décembre 2026 relatif aux tarifs des courses de taxi pour l'année 2027 ([Légifrance](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347805)), paru au Journal officiel du 27 décembre 2026. Le site est passé aux montants 2027 le 2 janvier 2027 (avant : 56 € / 65 € pour CDG, 45 € / 36 € pour Orly).
 
 | Forfait | Rive droite | Rive gauche |
 |---|---|---|
-| CDG ↔ Paris | 56 € | 65 € |
-| Orly ↔ Paris | 45 € | 36 € |
+| CDG ↔ Paris | 57 € | 67 € |
+| Orly ↔ Paris | 47 € | 36 € |
 
 - Rive droite : arrondissements 1 à 4, 8 à 12, 16 à 20. Rive gauche : 5 à 7, 13 à 15.
 - Suppléments autorisés : réservation immédiate 4 €, réservation à l'avance 7 €, 5,50 € par passager à partir du 5e. Bagages et péages inclus, même prix de jour comme de nuit.
-- La prise en charge (4,48 € au plus) concerne les courses au compteur, pas les forfaits.
+- La prise en charge (4,50 € au plus) concerne les courses au compteur, pas les forfaits.
 - Les forfaits ne s'appliquent qu'aux adresses dans Paris.
 
-Les montants sont aussi dans le bloc `TARIFS` de `assets/prix.js`, qui calcule le prix affiché dans les formulaires. Les montants, l'année et la date de l'arrêté apparaissent sur toutes les pages (title, meta, JSON-LD, contenu, pied de page). Ils figurent aussi dans `llms.txt`. À chaque nouvel arrêté annuel, tout mettre à jour d'un coup : `grep -rn "2026\|24 décembre 2025" --include=index.html --include=llms.txt .`
+Les montants sont aussi dans le bloc `TARIFS` de `assets/prix.js`, qui calcule le prix affiché dans les formulaires. Les montants, l'année et la date de l'arrêté apparaissent sur toutes les pages (title, meta, JSON-LD, contenu, pied de page). Ils figurent aussi dans `llms.txt`. À chaque nouvel arrêté annuel, tout mettre à jour d'un coup : `grep -rn "2027\|23 décembre 2026" --include=index.html --include=llms.txt .`
+
+Ce que la recherche sur l'année ne trouve pas, et qui change avec les forfaits :
+
+- les totaux avec réservation à l'avance (forfait + 7 €) et leur partage par voyageur dans les tableaux « à combien de voyageurs » : 64 €, 74 €, 54 € et 43 € en 2027 ;
+- les phrases de calcul des comparatifs (`/taxi-ou-rer-b-cdg/`, `/taxi-ou-ligne-14-orly/`, `/taxi-ou-uber-aeroport/`) : écart avec le RER à quatre, exemple du taxi van à cinq, ordre des barres du graphique Uber ;
+- le billet aéroport d'Île-de-France Mobilités, qui change le 1er janvier : 14,90 € plein tarif et 7,45 € tarif réduit en 2027 ([Bonjour RATP](https://www.bonjour-ratp.fr/titres-tarifs/ticket-paris-region-aeroports/)) ;
+- `npm run chatbot` après les pages, pour réécrire les deux `chatbot.json` ;
+- `<lastmod>` dans `sitemap.xml`, `dateModified` des comparatifs, et les posts à venir de `docs/fiche-google.md`.
+
+Les prix Uber de `/taxi-ou-uber-aeroport/` sont des moyennes relevées à la date affichée sur la page : ils ne suivent pas l'arrêté et se relèvent à part.
 
 ## Blocs de contenu des pages trajet
 

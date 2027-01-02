@@ -17,8 +17,8 @@
   {
    "id": "en-paris-airport-taxi-fares-1",
    "categorie": "fares",
-   "question": "How much is a taxi from CDG to Paris in 2026?",
-   "reponse": "€56 to the Right Bank (1st-4th, 8th-12th, 16th-20th arrondissements) and €65 to the Left Bank (5th-7th, 13th-15th). Same price in both directions, day and night.",
+   "question": "How much is a taxi from CDG to Paris in 2027?",
+   "reponse": "€57 to the Right Bank (1st-4th, 8th-12th, 16th-20th arrondissements) and €67 to the Left Bank (5th-7th, 13th-15th). Same price in both directions, day and night.",
    "motsCles": [
     "fare",
     "fares",
@@ -35,8 +35,8 @@
   {
    "id": "en-paris-airport-taxi-fares-2",
    "categorie": "fares",
-   "question": "How much is a taxi from Orly to Paris in 2026?",
-   "reponse": "€36 to the Left Bank (5th-7th, 13th-15th arrondissements) and €45 to the Right Bank (1st-4th, 8th-12th, 16th-20th). Same price in both directions, day and night.",
+   "question": "How much is a taxi from Orly to Paris in 2027?",
+   "reponse": "€36 to the Left Bank (5th-7th, 13th-15th arrondissements) and €47 to the Right Bank (1st-4th, 8th-12th, 16th-20th). Same price in both directions, day and night.",
    "motsCles": [
     "fare",
     "fares",
@@ -126,7 +126,7 @@
    "id": "en-cdg-airport-taxi-1",
    "categorie": "cdg",
    "question": "How much is a taxi from CDG to Paris?",
-   "reponse": "€56 to the Right Bank (1st-4th, 8th-12th, 16th-20th arrondissements) and €65 to the Left Bank (5th-7th, 13th-15th). It is a flat fare set by law: the meter does not apply.",
+   "reponse": "€57 to the Right Bank (1st-4th, 8th-12th, 16th-20th arrondissements) and €67 to the Left Bank (5th-7th, 13th-15th). It is a flat fare set by law: the meter does not apply.",
    "motsCles": [
     "cdg",
     "roissy",
@@ -143,7 +143,7 @@
    "id": "en-cdg-airport-taxi-2",
    "categorie": "cdg",
    "question": "How much is a taxi from CDG to the Eiffel Tower?",
-   "reponse": "€65. The Eiffel Tower is in the 7th arrondissement, on the Left Bank.",
+   "reponse": "€67. The Eiffel Tower is in the 7th arrondissement, on the Left Bank.",
    "motsCles": [
     "cdg",
     "roissy",
@@ -211,7 +211,7 @@
    "id": "en-orly-airport-taxi-1",
    "categorie": "orly",
    "question": "How much is a taxi from Orly to Paris?",
-   "reponse": "€36 to the Left Bank (5th-7th, 13th-15th arrondissements) and €45 to the Right Bank (all other arrondissements). It is a flat fare set by law: the meter does not apply.",
+   "reponse": "€36 to the Left Bank (5th-7th, 13th-15th arrondissements) and €47 to the Right Bank (all other arrondissements). It is a flat fare set by law: the meter does not apply.",
    "motsCles": [
     "orly"
    ],

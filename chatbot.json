@@ -26,7 +26,7 @@
    "id": "tarifs-1",
    "categorie": "tarifs",
    "question": "Ces tarifs sont-ils obligatoires pour tous les taxis ?",
-   "reponse": "Oui. Les forfaits aéroport sont fixés par arrêté préfectoral et obligatoires pour tous les taxis parisiens agréés. Aucun taxi ne peut vous facturer plus ou moins.",
+   "reponse": "Oui. Les forfaits aéroport sont fixés par arrêté et obligatoires pour tous les taxis parisiens agréés. Aucun taxi ne peut vous facturer plus ou moins.",
    "motsCles": [
     "tarif",
     "tarifs",
@@ -86,7 +86,7 @@
    "id": "tarifs-4",
    "categorie": "tarifs",
    "question": "Quel est le prix d'un taxi entre une gare parisienne et Orly ?",
-   "reponse": "36€ depuis les gares de la rive gauche (Montparnasse, Austerlitz) et 45€ depuis celles de la rive droite (gare de Lyon, gare du Nord, gare de l'Est, Saint-Lazare). Le détail est sur les pages prix du taxi Paris Orly et taxi Montparnasse ↔ Orly.",
+   "reponse": "36€ depuis les gares de la rive gauche (Montparnasse, Austerlitz) et 47€ depuis celles de la rive droite (gare de Lyon, gare du Nord, gare de l'Est, Saint-Lazare). Le détail est sur les pages prix du taxi Paris Orly et taxi Montparnasse ↔ Orly.",
    "motsCles": [
     "tarif",
     "tarifs",
@@ -286,7 +286,7 @@
    "id": "taxi-paris-cdg-5",
    "categorie": "cdg",
    "question": "Quelle est la différence entre taxi et application de chauffeur privé pour aller à CDG ?",
-   "reponse": "Le taxi parisien sous licence applique les tarifs forfaitaires officiels réglementés (56€/65€). Les applications de chauffeur privé pratiquent des tarifs libres - parfois moins chers hors pointe, parfois beaucoup plus chers (surge pricing). Le taxi offre une garantie tarifaire que ces applications n'ont pas.",
+   "reponse": "Le taxi parisien sous licence applique les tarifs forfaitaires officiels réglementés (57€/67€). Les applications de chauffeur privé pratiquent des tarifs libres - parfois moins chers hors pointe, parfois beaucoup plus chers (surge pricing). Le taxi offre une garantie tarifaire que ces applications n'ont pas.",
    "motsCles": [
     "cdg",
     "roissy",
@@ -438,8 +438,8 @@
   {
    "id": "taxi-paris-orly-1",
    "categorie": "orly",
-   "question": "Quel est le prix d'un taxi Paris → Orly en 2026 ?",
-   "reponse": "Le forfait fixé par l'arrêté du 24 décembre 2025 est de 36€ depuis la rive gauche (5e, 6e, 7e, 13e, 14e et 15e arrondissements) et de 45€ depuis la rive droite (1er au 4e, 8e au 12e, 16e au 20e). Le prix ne dépend ni du trafic ni du temps de trajet. Le détail par quartier est sur la page tarifs 2026.",
+   "question": "Quel est le prix d'un taxi Paris → Orly en 2027 ?",
+   "reponse": "Le forfait fixé par l'arrêté du 23 décembre 2026 est de 36€ depuis la rive gauche (5e, 6e, 7e, 13e, 14e et 15e arrondissements) et de 47€ depuis la rive droite (1er au 4e, 8e au 12e, 16e au 20e). Le prix ne dépend ni du trafic ni du temps de trajet. Le détail par quartier est sur la page tarifs 2027.",
    "motsCles": [
     "orly",
     "aller",
@@ -458,7 +458,7 @@
    "id": "taxi-paris-orly-2",
    "categorie": "orly",
    "question": "Le taxi pour Orly est-il plus cher la nuit ?",
-   "reponse": "Non. Le forfait aéroport est le même de jour comme de nuit, le week-end et les jours fériés : 36€ ou 45€ selon la rive de départ.",
+   "reponse": "Non. Le forfait aéroport est le même de jour comme de nuit, le week-end et les jours fériés : 36€ ou 47€ selon la rive de départ.",
    "motsCles": [
     "orly",
     "aller",
@@ -571,8 +571,8 @@
   {
    "id": "taxi-orly-paris-1",
    "categorie": "orly",
-   "question": "Quel est le prix d'un taxi Orly → Paris en 2026 ?",
-   "reponse": "36€ vers la rive gauche (5e, 6e, 7e, 13e, 14e et 15e arrondissements) et 45€ vers la rive droite (1er au 4e, 8e au 12e, 16e au 20e). Ce forfait est fixé par l'arrêté du 24 décembre 2025 et ne dépend pas du trafic.",
+   "question": "Quel est le prix d'un taxi Orly → Paris en 2027 ?",
+   "reponse": "36€ vers la rive gauche (5e, 6e, 7e, 13e, 14e et 15e arrondissements) et 47€ vers la rive droite (1er au 4e, 8e au 12e, 16e au 20e). Ce forfait est fixé par l'arrêté du 23 décembre 2026 et ne dépend pas du trafic.",
    "motsCles": [
     "orly",
     "arrivée",
@@ -767,7 +767,7 @@
    "id": "taxi-montparnasse-orly-1",
    "categorie": "gares",
    "question": "Quel est le prix d'un taxi entre la gare Montparnasse et Orly ?",
-   "reponse": "36€, dans les deux sens. La gare Montparnasse est sur la rive gauche (14e-15e arrondissement), où s'applique le forfait aéroport le plus bas fixé par l'arrêté du 24 décembre 2025.",
+   "reponse": "36€, dans les deux sens. La gare Montparnasse est sur la rive gauche (14e-15e arrondissement), où s'applique le forfait aéroport le plus bas fixé par l'arrêté du 23 décembre 2026.",
    "motsCles": [
     "montparnasse",
     "gare",
@@ -839,7 +839,7 @@
    "id": "taxi-austerlitz-orly-1",
    "categorie": "gares",
    "question": "Quel est le prix d'un taxi entre la gare d'Austerlitz et Orly ?",
-   "reponse": "36€, dans les deux sens. La gare d'Austerlitz est dans le 13e arrondissement, sur la rive gauche, où s'applique le forfait aéroport le plus bas fixé par l'arrêté du 24 décembre 2025.",
+   "reponse": "36€, dans les deux sens. La gare d'Austerlitz est dans le 13e arrondissement, sur la rive gauche, où s'applique le forfait aéroport le plus bas fixé par l'arrêté du 23 décembre 2026.",
    "motsCles": [
     "austerlitz",
     "gare",
@@ -893,7 +893,7 @@
    "id": "taxi-gare-de-lyon-orly-1",
    "categorie": "gares",
    "question": "Quel est le prix d'un taxi entre la gare de Lyon et Orly ?",
-   "reponse": "45€, dans les deux sens. La gare de Lyon est dans le 12e arrondissement, sur la rive droite. Le forfait est fixé par l'arrêté du 24 décembre 2025.",
+   "reponse": "47€, dans les deux sens. La gare de Lyon est dans le 12e arrondissement, sur la rive droite. Le forfait est fixé par l'arrêté du 23 décembre 2026.",
    "motsCles": [
     "gare de lyon",
     "gare",
@@ -946,7 +946,7 @@
   {
    "id": "taxi-gare-de-lyon-orly-5",
    "categorie": "gares",
-   "question": "Quels suppléments peuvent s'ajouter aux 45€ ?",
+   "question": "Quels suppléments peuvent s'ajouter aux 47€ ?",
    "reponse": "4€ pour une réservation immédiate, 7€ pour une réservation à l'avance, et 5,50€ par passager à partir du 5e. Bagages et péages inclus.",
    "motsCles": [
     "gare de lyon",
@@ -965,7 +965,7 @@
    "id": "taxi-ou-uber-aeroport-1",
    "categorie": "comparer",
    "question": "Uber est-il moins cher qu'un taxi pour aller à l'aéroport CDG ?",
-   "reponse": "En moyenne, oui pour un UberX : 41€ entre Paris et CDG sur le mois écoulé selon Uber, contre 56€ (rive droite) ou 65€ (rive gauche) pour le forfait taxi. Cette moyenne n'est pas un prix garanti : le prix Uber est calculé à chaque commande et augmente quand la demande est forte. Le forfait taxi, lui, est fixé par arrêté et ne change jamais.",
+   "reponse": "En moyenne, oui pour un UberX : 41€ entre Paris et CDG sur le mois écoulé selon Uber, contre 57€ (rive droite) ou 67€ (rive gauche) pour le forfait taxi. Cette moyenne n'est pas un prix garanti : le prix Uber est calculé à chaque commande et augmente quand la demande est forte. Le forfait taxi, lui, est fixé par arrêté et ne change jamais.",
    "motsCles": [
     "uber",
     "vtc",
@@ -1001,7 +1001,7 @@
    "id": "taxi-ou-uber-aeroport-3",
    "categorie": "comparer",
    "question": "Un taxi peut-il facturer plus que le forfait aéroport ?",
-   "reponse": "Seulement trois suppléments sont autorisés : 4€ pour une réservation immédiate, 7€ pour une réservation à l'avance, et 5,50€ par passager à partir du 5e. Pas de supplément pour les bagages, la nuit, le dimanche ou les embouteillages. Le forfait est fixé par l'arrêté du 24 décembre 2025.",
+   "reponse": "Seulement trois suppléments sont autorisés : 4€ pour une réservation immédiate, 7€ pour une réservation à l'avance, et 5,50€ par passager à partir du 5e. Pas de supplément pour les bagages, la nuit, le dimanche ou les embouteillages. Le forfait est fixé par l'arrêté du 23 décembre 2026.",
    "motsCles": [
     "uber",
     "vtc",
@@ -1055,7 +1055,7 @@
    "id": "taxi-ou-ligne-14-orly-1",
    "categorie": "comparer",
    "question": "Combien coûte la ligne 14 pour aller à Orly ?",
-   "reponse": "14€ par personne avec le ticket Paris Région - Aéroports (7€ en tarif réduit), valable 2 heures sur le métro, le RER et les trains des zones 1 à 5. Le ticket métro classique n'est pas valable jusqu'à l'aéroport.",
+   "reponse": "14,90€ par personne avec le ticket Paris Région - Aéroports (7,45€ en tarif réduit), valable 2 heures sur le métro, le RER et les trains des zones 1 à 5. Le ticket métro classique n'est pas valable jusqu'à l'aéroport.",
    "motsCles": [
     "métro",
     "ligne 14",
@@ -1073,7 +1073,7 @@
    "id": "taxi-ou-ligne-14-orly-2",
    "categorie": "comparer",
    "question": "À partir de combien de voyageurs le taxi est-il moins cher que le métro pour Orly ?",
-   "reponse": "Depuis la rive gauche, le taxi réservé à l'avance coûte 43€ (forfait 36€ + 7€) : 14,33€ par personne à trois, 10,75€ à quatre, contre 14€ le ticket. Depuis la rive droite, 52€ (45€ + 7€) : 13€ par personne à quatre.",
+   "reponse": "Depuis la rive gauche, le taxi réservé à l'avance coûte 43€ (forfait 36€ + 7€) : 14,33€ par personne à trois, 10,75€ à quatre, contre 14,90€ le ticket. Depuis la rive droite, 54€ (47€ + 7€) : 13,50€ par personne à quatre.",
    "motsCles": [
     "métro",
     "ligne 14",
@@ -1145,7 +1145,7 @@
    "id": "taxi-ou-rer-b-cdg-1",
    "categorie": "comparer",
    "question": "Combien coûte le RER B pour aller à l'aéroport CDG ?",
-   "reponse": "14€ par personne avec le ticket Paris Région - Aéroports (7€ en tarif réduit), valable 2 heures. Le ticket métro classique n'est pas valable jusqu'à l'aéroport.",
+   "reponse": "14,90€ par personne avec le ticket Paris Région - Aéroports (7,45€ en tarif réduit), valable 2 heures. Le ticket métro classique n'est pas valable jusqu'à l'aéroport.",
    "motsCles": [
     "rer",
     "rer b",
@@ -1165,7 +1165,7 @@
    "id": "taxi-ou-rer-b-cdg-2",
    "categorie": "comparer",
    "question": "Le taxi est-il moins cher que le RER B à plusieurs ?",
-   "reponse": "Presque. Depuis la rive droite, le taxi réservé à l'avance coûte 63€ (forfait 56€ + 7€), soit 15,75€ par personne à quatre, contre 14€ le ticket : 7€ de plus au total pour quatre, porte à porte avec les bagages. Depuis la rive gauche, 72€, soit 18€ par personne à quatre.",
+   "reponse": "Presque. Depuis la rive droite, le taxi réservé à l'avance coûte 64€ (forfait 57€ + 7€), soit 16€ par personne à quatre, contre 14,90€ le ticket : 4,40€ de plus au total pour quatre, porte à porte avec les bagages. Depuis la rive gauche, 74€, soit 18,50€ par personne à quatre.",
    "motsCles": [
     "rer",
     "rer b",
@@ -1225,7 +1225,7 @@
    "id": "taxi-ou-rer-b-cdg-5",
    "categorie": "comparer",
    "question": "Que faire en cas de grève du RER B pour aller à CDG ?",
-   "reponse": "Réserver un taxi la veille. Le forfait reste le même pendant une grève : 56€ depuis la rive droite, 65€ depuis la rive gauche, plus 7€ de réservation à l'avance. Les jours de grève, les prix des applications de chauffeur privé montent avec la demande, le forfait taxi ne bouge pas.",
+   "reponse": "Réserver un taxi la veille. Le forfait reste le même pendant une grève : 57€ depuis la rive droite, 67€ depuis la rive gauche, plus 7€ de réservation à l'avance. Les jours de grève, les prix des applications de chauffeur privé montent avec la demande, le forfait taxi ne bouge pas.",
    "motsCles": [
     "rer",
     "rer b",

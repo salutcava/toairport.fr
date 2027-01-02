@@ -12,8 +12,8 @@
  */
 (function () {
   const TARIFS = {
-    annee: 2026,
-    forfaits: { CDG: { droite: 56, gauche: 65 }, ORLY: { droite: 45, gauche: 36 } },
+    annee: 2027,
+    forfaits: { CDG: { droite: 57, gauche: 67 }, ORLY: { droite: 47, gauche: 36 } },
     rivesGauche: [5, 6, 7, 13, 14, 15],
     supplements: { immediate: 4, avance: 7, parPassagerDes5: 5.5 },
     // Délai sous lequel une réservation est « immédiate » (4 €) plutôt qu'« à l'avance » (7 €).
